@@ -23,7 +23,7 @@
 | **M5** — Luật & Đánh giá | Luật kết hợp, tương quan, độ đo, ca kiểm thử | D, G | `src/rules.py`, `src/evaluate.py`, `notebooks/03_rules.ipynb`, `06_evaluation.ipynb`, `report/appendices/phu_luc_D.md` | `feat/d-rules` |
 
 **Mốc bàn giao để không ai phải chờ ai:**
-- Cuối tuần 1: Phụ lục A, B; config + API/mock freeze.
+- Tuần 1: nộp **Phiếu đăng ký (Phụ lục A)** cho giảng viên (nhóm 4 người → làm 1 nội dung mở rộng); cuối tuần 1 nộp Phụ lục A, B; config + API/mock freeze.
 - Đầu tuần 2: M2 giao `bank_clean_v1.parquet` + `data_dictionary.csv`.
 - Cuối tuần 2: M4 có baseline; M3/M5/M2 dùng `pred_mock.csv`/baseline để code trước.
 - Đầu tuần 3: M4 chốt `outputs/predictions/pred_final.csv`.
@@ -94,6 +94,9 @@ python scripts/verify_setup.py
 Chi tiết Git: [`docs/git_workflow.md`](docs/git_workflow.md).
 Kế hoạch 4 tuần: [`docs/plan_4_nguoi.md`](docs/plan_4_nguoi.md).
 Hợp đồng dữ liệu/API: [`docs/contracts.md`](docs/contracts.md).
+Checklist đối chiếu đề bài: [`docs/submission_checklist.md`](docs/submission_checklist.md).
+Map Rubric R3: [`docs/rubric_mapping.md`](docs/rubric_mapping.md).
+Báo cáo tiến độ mốc 2/3: [`docs/progress/`](docs/progress/).
 
 ---
 
