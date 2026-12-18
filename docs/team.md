@@ -24,22 +24,20 @@
 - `docs/contracts.md`, `docs/phan_cong.md`, `docs/risk_register.md`: M1 cập nhật sau khi cả nhóm thống nhất (mọi người góp ý qua Issue/PR).
 - `requirements.txt`: M1 duyệt thay đổi (mở PR nhỏ hoặc Issue).
 
-## Nhánh Git
+## Nhánh Git (4 nhánh cố định — không tạo thêm, không xóa)
 
-| Nhánh | Vai | Mục đích | Trạng thái ban đầu |
-|---|---|---|---|
-| `main` | M1 | Bản chốt ổn định | có commit khởi tạo |
-| `develop` | cả nhóm | Nhánh tích hợp | tạo từ `main` |
-| `feat/a-problem` | M1 | Khối A: bối cảnh, câu hỏi, CRISP-DM | tạo sẵn |
-| `feat/b-preprocess` | M2 | Khối B: tiền xử lý | tạo sẵn |
-| `feat/e-classification` | M4 | Khối E: phân lớp | tạo sẵn |
-| `feat/d-rules` | M5 | Khối D: luật kết hợp | tạo sẵn |
-| `feat/c-eda` | M2 | Khối C: EDA (tạo khi bắt đầu) | chưa tạo |
-| `feat/ext1-two-versions` | M2 | Mở rộng 1 | chưa tạo |
-| `feat/f-clustering` | M1 | Khối F: phân cụm | chưa tạo |
-| `feat/g-error-analysis` | M4 | 04b phân tích lỗi | chưa tạo |
-| `feat/g-evaluation` | M5 | Khối G: đánh giá, ca kiểm thử | chưa tạo |
-| `docs/h-*` | M1 | Phụ lục, slide, nhật ký | chưa tạo |
+| Nhánh | Vai | Phụ trách toàn bộ |
+|---|---|---|
+| `main` | M1 | Bản chốt ổn định, chỉ nhận merge từ `develop` tại mốc ổn định |
+| `develop` | cả nhóm | Nhánh tích hợp, chỉ nhận PR từ 4 nhánh `feat/...` |
+| `feat/a-problem` | M1 | A, F, H, `src/config.py`, `docs/`, `slides/`, báo cáo/slide/zip |
+| `feat/b-preprocess` | M2 | B, C, mở rộng 1 |
+| `feat/e-classification` | M4 | E + phân tích lỗi (04b) |
+| `feat/d-rules` | M5 | D, G, Phụ lục D |
+
+- Mỗi người chỉ commit/push trên đúng nhánh `feat/...` của mình. **Không tạo thêm nhánh, không xóa nhánh, không commit sang nhánh bạn khác.**
+- Đầu việc mới = Issue mới + commit mới trên cùng nhánh của mình; xong đầu việc nhỏ nào mở PR nhỏ ngay đầu việc đó vào `develop` (không gom cả khối vào 1 PR to).
+- Trước khi PR: `git fetch origin && git merge origin/develop` (không merge `feat/...` của bạn khác, không rebase/force push).
 
 ## Reviewer vòng tròn (4 người)
 

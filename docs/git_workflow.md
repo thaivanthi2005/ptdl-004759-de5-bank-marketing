@@ -32,16 +32,18 @@ git switch feat/<branch-cua-minh>
 # code trên đúng file mình sở hữu...
 ```
 
-- **Không** commit trực tiếp lên `main`/`develop`.
+- Mỗi người chỉ dùng **đúng 1 nhánh có sẵn** của mình: `feat/a-problem` (M1), `feat/b-preprocess` (M2), `feat/e-classification` (M4), `feat/d-rules` (M5).
+- **Không** tạo thêm nhánh, **không** xóa nhánh, **không** commit trực tiếp lên `main`/`develop`.
 - **Không** checkout/sửa file của người khác.
 - Raw data không nằm trong git: chạy `python scripts/download_data.py` (hoặc copy từ drive chung) rồi `python scripts/verify_setup.py`.
+- Cả nhóm bắt đầu ngay bằng mock trong `data/sample/` + hợp đồng `docs/contracts.md`; không chờ người khác xong mới làm.
 
 ## 3. Vòng làm việc
 
 ```bash
-# trước khi bắt đầu làm / trước khi PR: đồng bộ với develop mới nhất
+# trước khi bắt đầu làm / trước khi PR: đồng bộ develop mới nhất vào nhánh của mình
 git fetch origin
-git rebase origin/develop
+git merge origin/develop
 
 # commit nhỏ, rõ việc
 git add <file-cua-minh>
@@ -51,21 +53,22 @@ git push -u origin feat/<branch-cua-minh>
 
 - Tạo **Pull Request → `develop`** (không phải `main`), chọn reviewer theo bảng vòng tròn trong `docs/team.md`.
 - PR phải ghi: Issue liên quan, file thay đổi, cách đã kiểm tra (`python scripts/verify_setup.py`, `pytest -q`...).
-- Reviewer approve → merge bằng **Create a merge commit** (không squash) → xóa branch trên GitHub.
-- Sau khi merge: `git switch develop && git pull`, tạo branch mới cho task kế tiếp từ `develop`.
+- Reviewer approve → merge bằng **Create a merge commit** (không squash) → **không xóa nhánh**.
+- Sau khi merge: vẫn ở nhánh của mình, chạy `git fetch origin && git merge origin/develop && git push origin feat/<branch-cua-minh>` rồi làm tiếp đầu việc kế tiếp trên chính nhánh đó.
+- Không merge `feat/...` của bạn khác vào nhánh mình; chỉ merge `origin/develop`.
 
-## 4. Chia nhánh theo task, không ôm branch quá lâu
+## 4. Bốn nhánh cố định — không tạo thêm, không chờ nhau
 
-- Branch ban đầu đã tạo sẵn cho task đầu tiên của mỗi người.
-- Task tiếp theo tạo branch mới từ `develop` mới nhất: `feat/c-eda`, `feat/ext1-two-versions`, `feat/f-clustering`, `feat/g-error-analysis`, `feat/g-evaluation`, `docs/h-...`.
-- Nếu branch cũ đã lỡ làm nhiều thứ: tách PR nhỏ nếu được; xong việc nào mở PR việc đó, đừng để branch treo lâu.
+- Chỉ có đúng 4 nhánh `feat/...` ở trên; mỗi người 1 nhánh, sống suốt dự án. Không tạo nhánh mới, không xóa nhánh.
+- Đầu việc mới = Issue mới + commit mới trên nhánh của mình. Xong đầu việc nhỏ nào mở **PR nhỏ ngay đầu việc đó** (không gom cả khối vào 1 PR to).
+- Làm song song: dùng mock `data/sample/` + hợp đồng `docs/contracts.md` để code ngay; ai xong phần nhỏ nào merge `develop` sớm phần đó, người khác `git fetch origin && git merge origin/develop` để lấy tiếp — không chờ cả khối.
 
 ## 5. Xử lý xung đột & bất biến
 
 - **Notebook**: mỗi notebook một chủ. Trước khi commit xóa output (Clear All Outputs) để tránh conflict; khi chốt báo cáo M1 chạy lại toàn bộ và commit bản có output. Không commit output rác.
 - **File dùng chung**: `config.py`, `preprocess.py`, `viz.py`, `pred_final.csv`, `bank_clean_v1.parquet` — không sửa nếu không phải chủ. Muốn đổi: Issue + tag cả nhóm + M1 đồng ý; ưu tiên chỉ thêm, không đổi chữ ký cũ.
-- **Rebase conflict**: báo chủ file, không tự ý chọn bừa “accept incoming/current”; nhờ chủ file quyết định.
-- **Recycle**: không `git push --force` lên nhánh chung.
+- **Merge conflict (khi merge `origin/develop`)**: chạy `git status` xem file conflict; báo chủ file, không tự ý chọn bừa “accept incoming/current”; sửa tay → `git add <file>` → `git commit` để hoàn tất merge; muốn hủy thì `git merge --abort`.
+- **Không `git push --force`** lên bất kỳ nhánh nào.
 
 ## 6. Commit message gợi ý
 

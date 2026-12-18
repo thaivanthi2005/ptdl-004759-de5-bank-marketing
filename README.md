@@ -15,18 +15,18 @@
 > M2 kiêm phần EDA + `src/viz.py`; mỗi chủ khối tự vẽ hình kết quả của khối mình; M1 lo định dạng/báo cáo/slide/zip.
 > Chi tiết + tên/MSSV xem [`docs/team.md`](docs/team.md); nhiệm vụ cụ thể xem [`docs/phan_cong.md`](docs/phan_cong.md).
 
-| Vai | Phụ trách | Khối | File / thư mục sở hữu | Nhánh đầu tiên |
+| Vai | Phụ trách | Khối | File / thư mục sở hữu | Nhánh cố định (1 người 1 nhánh) |
 |---|---|---|---|---|
 | **M1** — Nhóm trưởng | Bối cảnh, quy trình, phân cụm, quản lý nhóm, báo cáo/slide/zip | A, F, H | `src/config.py`, `src/clustering.py`, `notebooks/05_clustering.ipynb`, `report/` (format), `slides/`, `docs/` | `feat/a-problem` |
 | **M2** — Dữ liệu & Trực quan hóa | Tiền xử lý, EDA, mở rộng 1 | B, C, ext1 | `src/preprocess.py`, `src/viz.py`, `notebooks/01_preprocess.ipynb`, `02_eda.ipynb`, `08_ext_versions.ipynb`, `data/processed/` | `feat/b-preprocess` |
 | **M4** — Mô hình | Phân lớp, tuning, phân tích lỗi | E + G (lỗi) | `src/models.py`, `notebooks/04_classification.ipynb`, `04b_error_analysis.ipynb`, `outputs/predictions/` | `feat/e-classification` |
 | **M5** — Luật & Đánh giá | Luật kết hợp, tương quan, độ đo, ca kiểm thử | D, G | `src/rules.py`, `src/evaluate.py`, `notebooks/03_rules.ipynb`, `06_evaluation.ipynb`, `report/appendices/phu_luc_D.md` | `feat/d-rules` |
 
-**Phối hợp không chờ nhau:**
-- M1 dựng repo, hợp đồng + mock data (`data/sample/`) trước để cả nhóm code song song.
-- M2 chuẩn bị `bank_clean_v1.parquet` + `data_dictionary.csv`; M4 dùng file này để train, M5/M1 dùng mock nếu chưa có dữ liệu/pred thật.
-- M4 chốt `outputs/predictions/pred_final.csv` để M5 đánh giá; sau đó M1 ghép báo cáo, slide, zip.
-- Chi tiết thứ tự phụ thuộc: [`docs/phan_cong.md`](docs/phan_cong.md).
+**Làm song song — không ai phải chờ ai:**
+- Base đã có sẵn `src/config.py`, hợp đồng `docs/contracts.md`, mock data `data/sample/` và notebook skeleton: cả 4 người bắt đầu code ngay trên nhánh của mình.
+- M1 làm A + F + báo cáo/slide; M2 làm B (`get_preprocessor` + mock, PR sớm) → C (EDA) → ext1; M4 làm E + phân tích lỗi trên mock, nối `bank_clean_v1` khi M2 merge; M5 làm D + G trên mock/`pred_mock.csv`, nối `pred_final.csv` khi M4 merge.
+- Ai xong đầu việc nhỏ nào mở PR nhỏ ngay đầu việc đó vào `develop`; người khác `git fetch origin && git merge origin/develop` để lấy tiếp, không chờ cả khối.
+- Chi tiết: [`docs/phan_cong.md`](docs/phan_cong.md).
 
 ---
 
@@ -79,9 +79,9 @@ python scripts/verify_setup.py
 ## 4. Quy tắc vàng
 
 1. **Mỗi file một chủ.** Không sửa file người khác; cần sửa thì mở Issue, chủ file sửa.
-2. **Mỗi task một branch** rẽ từ `develop` mới nhất. Không push thẳng `main`/`develop`.
-3. **PR nhỏ, xong task nào merge task đó**, có reviewer approve. Không ôm branch quá lâu.
-4. Trước khi PR: `git fetch origin && git rebase origin/develop`; sau khi merge: xóa branch, pull `develop`.
+2. **4 nhánh cố định — mỗi người 1 nhánh** (`feat/a-problem`, `feat/b-preprocess`, `feat/e-classification`, `feat/d-rules`). Chỉ commit/push trên nhánh của mình; **không tạo thêm nhánh, không xóa nhánh**, không push thẳng `main`/`develop`.
+3. **PR nhỏ — xong đầu việc nào mở PR ngay đầu việc đó**, có reviewer vòng tròn approve. Không gom nhiều đầu việc vào 1 PR to.
+4. Trước khi PR: `git fetch origin && git merge origin/develop`; sau khi merge: tiếp tục làm trên nhánh của mình (không xóa nhánh) và đồng bộ `origin/develop`. Không force push.
 5. **Không đổi chữ ký API/contract** đang có (`get_preprocessor`, `viz.py`, `pred_*.csv`, `row_id`…). Muốn đổi: Issue + tag cả nhóm + M1 đồng ý; ưu tiên chỉ thêm, không phá code cũ.
 6. **KHÔNG dùng `duration`** trong mô hình, luật kết hợp, phân cụm. `unknown` là thiếu; `pdays = -1` là chưa liên hệ (không phải thiếu).
 7. Không commit raw data, file DOCX/PPTX, output rác; xóa output notebook trước khi commit (M1 chạy lại toàn bộ khi chốt báo cáo).
@@ -99,7 +99,7 @@ Map Rubric R3: [`docs/rubric_mapping.md`](docs/rubric_mapping.md).
 
 ## 5. Những gì đã có sẵn trong bộ khung này
 
-- Repo git với nhánh `main`, `develop` và 4 nhánh task đầu tiên cho 4 người.
+- Repo git với nhánh `main`, `develop` và 4 nhánh cố định cho 4 người (mỗi người 1 nhánh, không tạo thêm).
 - `src/config.py` lõi + stub có docstring cho từng module (`preprocess`, `viz`, `models`, `rules`, `evaluate`, `clustering`).
 - `src/viz.py` đã có `apply_style()`, `figure_path()`, `save_figure()` dùng chung.
 - Raw data + checksum + script tải lại; mock data 300 dòng đúng schema; `pred_mock.csv`.

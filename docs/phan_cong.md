@@ -2,7 +2,7 @@
 
 > Nhóm 4 người bỏ vai M3 theo kế hoạch gốc; giữ mã **M1, M2, M4, M5** cho khớp file phân công cũ.
 > Chỉ làm **1 nội dung mở rộng: mở rộng 1 — so sánh hai phiên bản dữ liệu** (`bank-full` vs `bank-additional-full`).
-> Không có lịch theo tuần trong repo; mỗi người chủ động làm phần mình theo thứ tự phụ thuộc bên dưới.
+> Chỉ dùng **4 nhánh Git cố định** (mỗi người 1 nhánh, không tạo thêm, không xóa); cả nhóm làm song song từ base + mock data, không chờ nhau.
 
 ## 1. Nhiệm vụ theo vai
 
@@ -13,16 +13,31 @@
 | **M4** — Mô hình | E + G (lỗi) | ≥3 mô hình phân lớp (LR, Decision Tree, Random Forest); CV phân tầng, xử lý mất cân bằng, tuning, chọn threshold bằng CV; diễn giải cây quyết định; phân tích lỗi FN/FP, thử điều chỉnh | `src/models.py`; `notebooks/04_classification.ipynb`, `04b_error_analysis.ipynb`; `outputs/predictions/pred_*.csv`, `pred_final.csv`; `report/04d_phan_lop.md`, `05b_phan_tich_loi.md` | `outputs/predictions/` |
 | **M5** — Luật & Đánh giá | D, G | Transaction `thuộc_tính=giá_trị` + `y`; Apriori/FP-growth; luật `y=yes` lift > 1, đối chiếu `y=no`; tương quan lift/χ²/Cramér's V; đánh giá precision/recall/F1/PR-AUC, ma trận nhầm lẫn, so với gọi ngẫu nhiên; bảng ca kiểm thử | `src/rules.py`, `src/evaluate.py`; `notebooks/03_rules.ipynb`, `06_evaluation.ipynb`; `report/04c_luat_ket_hop.md`, `05a_kiem_thu_danh_gia.md`; Phụ lục D; tổng hợp Chương 5 | `report/appendices/phu_luc_D.md` |
 
-## 2. Thứ tự phụ thuộc (không chia theo tuần)
+## 2. Bốn nhánh Git cố định — mỗi người 1 nhánh
 
-1. **M1** dựng repo, `src/config.py`, hợp đồng `docs/contracts.md` và mock data (`data/sample/`) để cả nhóm code song song.
-2. **M2** chốt schema + từ điển dữ liệu và `bank_clean_v1.parquet`; sau `v1` là bất biến (muốn sửa phải bump `DATA_VERSION` + Issue).
-3. **M2** làm EDA (C) và mở rộng 1; **M1** làm phân cụm (F) — hai phần này dùng `bank_clean_v1` và có thể chạy song song.
-4. **M4** train mô hình (E) trên `bank_clean_v1`, xuất `pred_*.csv` rồi chốt `pred_final.csv`; chưa có dữ liệu/pred thật thì M5 và M1 dùng `data/sample/` để code trước.
-5. **M5** đánh giá (G) trên `outputs/predictions/pred_final.csv`; tổng hợp Chương 5 từ `05a` + `05b` của M4.
-6. **M1** ghép báo cáo từ các file `.md`, đánh số hình/bảng, xuất DOCX/PDF, ghép slide, chạy lại toàn bộ từ raw và đóng gói zip.
+| Nhánh | Vai | Phụ trách toàn bộ |
+|---|---|---|
+| `feat/a-problem` | M1 | A, F, H; `src/config.py`, `docs/`, `slides/`, định dạng/ghép báo cáo, zip |
+| `feat/b-preprocess` | M2 | B, C, mở rộng 1; `src/preprocess.py`, `src/viz.py`, `data/processed/` |
+| `feat/e-classification` | M4 | E + phân tích lỗi (04b); `src/models.py`, `outputs/predictions/` |
+| `feat/d-rules` | M5 | D, G; `src/rules.py`, `src/evaluate.py`, `report/appendices/phu_luc_D.md` |
 
-## 3. Sản phẩm nộp (theo đề bài)
+Chỉ commit/push trên nhánh của mình; **không tạo thêm nhánh, không xóa nhánh, không commit sang nhánh bạn khác**. PR nhỏ vào `develop`, reviewer vòng tròn ở `docs/team.md`.
+
+## 3. Làm song song — không ai phải chờ ai
+
+Base đã có sẵn `src/config.py`, hợp đồng `docs/contracts.md`, mock data `data/sample/` (`mock_bank_clean.csv`, `pred_mock.csv`) và notebook skeleton, nên cả 4 người bắt đầu ngay:
+
+| Vai | Bắt đầu ngay (không chờ) | Nối vào khi `develop` có |
+|---|---|---|
+| **M1** | A + F (phân cụm trên mock), Chương 1/3/7, format báo cáo/slide | Dùng `bank_clean_v1.parquet` khi M2 merge để rerun phân cụm và chốt số; ghép báo cáo/slide/zip cuối |
+| **M2** | B: `get_preprocessor` + mock → PR sớm; C: EDA trên mock; ext1: so sánh schema + loader `bank-additional-full.csv` | Dùng `bank_clean_v1` thật để chốt hình/số; dùng API trong `src/models.py` khi M4 merge baseline để chạy ext1 |
+| **M4** | E: pipeline LR/DT/RF trên mock + `get_preprocessor` contract; 04b phân tích lỗi trên mock | Rerun trên `bank_clean_v1` khi M2 merge; chốt `pred_final.csv` cho M5 |
+| **M5** | D: luật kết hợp trên mock; G: `src/evaluate.py` chạy với `pred_mock.csv` đúng hợp đồng `pred_*` | Rerun luật trên data thật; chấm điểm `pred_final.csv` khi M4 merge; tổng hợp Chương 5 |
+
+Cách nối không chờ: ai xong đầu việc nhỏ nào mở **PR nhỏ ngay đầu việc đó** vào `develop`; người khác `git fetch origin && git merge origin/develop` vào nhánh mình để lấy tiếp. `bank_clean_v1.parquet` bất biến sau v1 (muốn sửa phải bump `DATA_VERSION` + Issue).
+
+## 4. Sản phẩm nộp (theo đề bài)
 
 - Báo cáo thuyết minh PDF + DOCX (20–30 trang A4 không kể phụ lục, Times New Roman 13, giãn dòng 1,3).
 - Mã nguồn chạy lại được từ dữ liệu gốc (`notebooks/`, `src/`, `scripts/`, `README.md`, `requirements.txt`).
@@ -33,7 +48,7 @@
 
 Đối chiếu chi tiết từng yêu cầu: [`submission_checklist.md`](submission_checklist.md) · Rubric R3: [`rubric_mapping.md`](rubric_mapping.md).
 
-## 4. Điểm dễ mất điểm
+## 5. Điểm dễ mất điểm
 
 - Không đưa `duration` vào mô hình/luật/cụm.
 - `unknown` là thiếu (so sánh ≥2 cách xử lý); `pdays = -1` là chưa liên hệ, không phải thiếu.

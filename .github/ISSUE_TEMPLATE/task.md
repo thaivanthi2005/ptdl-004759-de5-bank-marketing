@@ -11,7 +11,7 @@ assignees: ""
 
 ## Người phụ trách / vai
 - Vai: M?
-- Branch: `feat/...` (rẽ từ `develop` mới nhất)
+- Branch: chọn 1 trong 4 nhánh cố định (`feat/a-problem`, `feat/b-preprocess`, `feat/e-classification`, `feat/d-rules`) — không tạo nhánh mới
 - File được sửa: `...`
 
 ## Sản phẩm đầu ra
