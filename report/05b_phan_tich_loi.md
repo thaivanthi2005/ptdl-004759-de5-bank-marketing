@@ -1,4 +1,4 @@
-<!-- Owner: M4 | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: C | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 5.2 — Phân tích lỗi và điều chỉnh
 

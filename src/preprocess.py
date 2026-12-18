@@ -1,4 +1,4 @@
-"""Tiền xử lý dữ liệu — Owner: M2 (khối B).
+"""Tiền xử lý dữ liệu — Owner: B (khối B).
 
 Hợp đồng chi tiết: docs/contracts.md
 - Chỉ trả về ColumnTransformer CHƯA fit; mọi phép fit (imputer, scaler, encoder)
@@ -29,8 +29,8 @@ def get_preprocessor(strategy: str = "keep_unknown") -> ColumnTransformer:
     sklearn.compose.ColumnTransformer
         Chưa fit. Không chứa duration trong danh sách đặc trưng.
     """
-    # TODO(M2): triển khai theo docs/contracts.md + notebooks/01_preprocess.ipynb
+    # TODO(B): triển khai theo docs/contracts.md + notebooks/01_preprocess.ipynb
     raise NotImplementedError(
-        "M2 triển khai get_preprocessor(); xem docs/contracts.md. "
+        "B triển khai get_preprocessor(); xem docs/contracts.md. "
         f"Strategy hợp lệ: {PREPROCESS_STRATEGIES}"
     )

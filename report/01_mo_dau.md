@@ -1,4 +1,4 @@
-<!-- Owner: M1 | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: A | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 1 — Mở đầu
 

@@ -1,4 +1,4 @@
-<!-- Owner: M2 | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: B | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 4.1 — Tiền xử lý dữ liệu (khối B)
 

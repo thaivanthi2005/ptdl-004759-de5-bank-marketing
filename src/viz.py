@@ -1,4 +1,4 @@
-"""Style và helper vẽ hình dùng chung — Owner: M2 (sau khi nhóm 4 người bỏ vai M3).
+"""Style và helper vẽ hình dùng chung — Owner: B (nhóm 4 người).
 
 Nguyên tắc:
 - Dùng Matplotlib thuần (không seaborn).
@@ -65,7 +65,7 @@ def save_figure(fig: plt.Figure, filename: str, *, tight: bool = True) -> Path:
     return out
 
 
-# TODO(M2): thêm các hàm vẽ dùng chung khi cần, ví dụ:
+# TODO(B): thêm các hàm vẽ dùng chung khi cần, ví dụ:
 # - plot_target_rate_by(...)
 # - plot_distribution_by_target(...)
 # - plot_confusion_matrix(...)

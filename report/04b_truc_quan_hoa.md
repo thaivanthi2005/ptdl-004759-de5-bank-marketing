@@ -1,4 +1,4 @@
-<!-- Owner: M2 | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: B | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 4.2 — Trực quan hóa dữ liệu (khối C)
 
@@ -14,7 +14,7 @@
 <!-- Hình: phân bố (symlog hoặc cắt phân vị) -->
 
 ## 4.2.4 Quan hệ giữa các biến
-<!-- Heatmap tương quan số; lưu ý pdays=-1, day là rời rạc; Cramér's V cho biến phân loại (tham chiếu M5) -->
+<!-- Heatmap tương quan số; lưu ý pdays=-1, day là rời rạc; Cramér's V cho biến phân loại (tham chiếu D) -->
 
 ## 4.2.5 Nhận xét tổng hợp từ EDA
 <!-- 3–5 phát hiện chính dẫn sang D/E/F -->

@@ -1,4 +1,4 @@
-"""Phân cụm khách hàng bằng K-means — Owner: M1 (khối F).
+"""Phân cụm khách hàng bằng K-means — Owner: A (khối F).
 
 Hợp đồng chi tiết: docs/contracts.md
 - Đặc trưng nhân khẩu + tài chính: age, balance, job, marital, education, default,
@@ -7,4 +7,4 @@ Hợp đồng chi tiết: docs/contracts.md
 - Mô tả từng cụm kèm tỷ lệ đăng ký (chỉ dùng y để mô tả cụm).
 """
 
-# TODO(M1): triển khai theo docs/contracts.md + notebooks/05_clustering.ipynb
+# TODO(A): triển khai theo docs/contracts.md + notebooks/05_clustering.ipynb

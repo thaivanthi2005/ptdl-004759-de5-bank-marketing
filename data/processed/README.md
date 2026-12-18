@@ -1,6 +1,6 @@
-# Dữ liệu đã xử lý (data/processed) — chủ: M2
+# Dữ liệu đã xử lý (data/processed) — chủ: B
 
-Thư mục này ban đầu trống. M2 sẽ tạo:
+Thư mục này ban đầu trống. B sẽ tạo:
 
 | File | Mô tả |
 |---|---|

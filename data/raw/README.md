@@ -47,4 +47,4 @@ df = pd.read_csv("data/raw/bank-full.csv", sep=";", encoding="utf-8")
 - 21 cột: `age, job, marital, education, default, housing, loan, contact, month, day_of_week, duration, campaign, pdays, previous, poutcome, emp.var.rate, cons.price.idx, cons.conf.idx, euribor3m, nr.employed, y`
 - **Khác bản chính:** không có `balance` và `day`; thay bằng `day_of_week` + 5 biến vĩ mô (`emp.var.rate`, `cons.price.idx`, `cons.conf.idx`, `euribor3m`, `nr.employed`).
 - `y`: `no` = 36.548, `yes` = 4.640 (11,27%).
-- Vì schema khác, "chạy lại pipeline M4" cần adapter/mapping; không so sánh khập khiễng 2 bản khi đặc trưng khác nhau. Xem `docs/contracts.md` mục 1 và kế hoạch mở rộng 1.
+- Vì schema khác, "chạy lại pipeline C" cần adapter/mapping; không so sánh khập khiễng 2 bản khi đặc trưng khác nhau. Xem `docs/contracts.md` mục 1 và kế hoạch mở rộng 1.

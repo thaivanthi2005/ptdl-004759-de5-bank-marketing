@@ -1,4 +1,4 @@
-<!-- Owner: M5 | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: D | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 4.3 — Mẫu thường xuyên, luật kết hợp và tương quan (khối D — trọng tâm)
 

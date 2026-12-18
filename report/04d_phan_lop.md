@@ -1,4 +1,4 @@
-<!-- Owner: M4 | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: C | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 4.4 — Phân lớp và dự đoán (khối E — trọng tâm)
 

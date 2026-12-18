@@ -1,4 +1,4 @@
-<!-- Owner: M1 -->
+<!-- Owner: A -->
 
 # Phụ lục C — Bảng tự đánh giá đóng góp
 

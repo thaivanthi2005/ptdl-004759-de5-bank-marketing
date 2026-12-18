@@ -23,7 +23,7 @@ Thumbs.db
 *.log
 
 # Báo cáo / slide dạng nhị phân không đưa vào git
-# (M1 giữ file cuối, xuất từ markdown; xem docs/contracts.md)
+# (A giữ file cuối, xuất từ markdown; xem docs/contracts.md)
 *.docx
 *.pptx
 ~$*.docx

@@ -1,4 +1,4 @@
-# Q&A vấn đáp — M1 (Thái Văn Thi)
+# Q&A vấn đáp — A (Thái Văn Thi)
 
 > Mỗi người soạn ≥5 câu hỏi–đáp về phần mình phụ trách; trả lời được trước buổi thi.
 > Câu hỏi chung của nhóm xem `docs/qa/common.md`.

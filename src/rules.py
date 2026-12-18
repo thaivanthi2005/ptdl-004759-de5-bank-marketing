@@ -1,4 +1,4 @@
-"""Luật kết hợp & tương quan — Owner: M5 (khối D).
+"""Luật kết hợp & tương quan — Owner: D (khối D).
 
 Hợp đồng chi tiết: docs/contracts.md
 - Mỗi khách hàng là một transaction gồm các cặp thuộc_tính=giá_trị (kèm y=yes/no).
@@ -8,4 +8,4 @@ Hợp đồng chi tiết: docs/contracts.md
   so sánh với luật y=no, kiểm tra lift/χ²/Cramér's V.
 """
 
-# TODO(M5): triển khai theo docs/contracts.md + notebooks/03_rules.ipynb
+# TODO(D): triển khai theo docs/contracts.md + notebooks/03_rules.ipynb

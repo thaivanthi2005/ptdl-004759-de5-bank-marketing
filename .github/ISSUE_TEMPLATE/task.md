@@ -11,7 +11,7 @@ assignees: ""
 
 ## Người phụ trách / vai
 - Vai: M?
-- Branch: chọn 1 trong 4 nhánh cố định (`feat/a-problem`, `feat/b-preprocess`, `feat/e-classification`, `feat/d-rules`) — không tạo nhánh mới
+- Branch: chọn 1 trong 4 nhánh cố định (`feat/a-problem`, `feat/b-preprocess`, `feat/c-classification`, `feat/d-rules`) — không tạo nhánh mới
 - File được sửa: `...`
 
 ## Sản phẩm đầu ra
@@ -23,7 +23,7 @@ assignees: ""
 - [ ] Không có `duration` trong model/rules/clustering
 - [ ] Không fit transform trên test
 - [ ] Đã mở PR, reviewer approve, merge vào `develop` (không squash)
-- [ ] Ghi nhật ký `docs/log/<Vai>.md`
+- [ ] Ghi nhật ký `docs/log/<A|B|C|D>.md`
 
 ## Ghi chú
 - ...

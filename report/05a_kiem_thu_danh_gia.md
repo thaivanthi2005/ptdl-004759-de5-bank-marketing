@@ -1,4 +1,4 @@
-<!-- Owner: M5 | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: D | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 5.1 — Kiểm thử và đánh giá (khối G)
 

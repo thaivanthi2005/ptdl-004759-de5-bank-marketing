@@ -14,7 +14,7 @@
 - [ ] `pytest -q` OK (nếu có test liên quan)
 - [ ] Không có `duration` trong model/rules/clustering
 - [ ] Không fit scaler/imputer/encoder trên toàn bộ dữ liệu
-- [ ] Notebook đã Clear All Outputs trước khi commit (trừ bản chốt cuối của M1)
+- [ ] Notebook đã Clear All Outputs trước khi commit (trừ bản chốt cuối của A)
 - [ ] Không sửa file của người khác / không đổi chữ ký API đang có
 
 ## Reviewer

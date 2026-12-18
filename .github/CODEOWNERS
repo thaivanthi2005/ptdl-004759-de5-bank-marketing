@@ -1,11 +1,11 @@
-# CODEOWNERS — mẫu cho nhóm 4 người (M1, M2, M4, M5)
+# CODEOWNERS — mẫu cho nhóm 4 người (A, B, C, D)
 # TODO: Sau khi tạo repo GitHub, thay các @...-handle bằng username GitHub thật
 #       (xem docs/team.md), bỏ dấu # ở các dòng bên dưới và commit vào develop.
 #
-# M1: @thaivanthi2005
-# M2: @M2-github-handle
-# M4: @M4-github-handle
-# M5: @M5-github-handle
+# A: @thaivanthi2005
+# B: @B-github-handle
+# C: @C-github-handle
+# D: @D-github-handle
 #
 # *                       @thaivanthi2005
 # /src/config.py          @thaivanthi2005
@@ -14,19 +14,19 @@
 # /report/                @thaivanthi2005
 # /slides/                @thaivanthi2005
 #
-# /src/preprocess.py      @M2-github-handle
-# /src/viz.py             @M2-github-handle
-# /notebooks/01_preprocess.ipynb @M2-github-handle
-# /notebooks/02_eda.ipynb @M2-github-handle
-# /notebooks/08_ext_versions.ipynb @M2-github-handle
-# /data/processed/        @M2-github-handle
+# /src/preprocess.py      @B-github-handle
+# /src/viz.py             @B-github-handle
+# /notebooks/01_preprocess.ipynb @B-github-handle
+# /notebooks/02_eda.ipynb @B-github-handle
+# /notebooks/08_ext_versions.ipynb @B-github-handle
+# /data/processed/        @B-github-handle
 #
-# /src/models.py          @M4-github-handle
-# /notebooks/04_classification.ipynb @M4-github-handle
-# /notebooks/04b_error_analysis.ipynb @M4-github-handle
-# /outputs/predictions/   @M4-github-handle
+# /src/models.py          @C-github-handle
+# /notebooks/04_classification.ipynb @C-github-handle
+# /notebooks/04b_error_analysis.ipynb @C-github-handle
+# /outputs/predictions/   @C-github-handle
 #
-# /src/rules.py           @M5-github-handle
-# /src/evaluate.py        @M5-github-handle
-# /notebooks/03_rules.ipynb @M5-github-handle
-# /notebooks/06_evaluation.ipynb @M5-github-handle
+# /src/rules.py           @D-github-handle
+# /src/evaluate.py        @D-github-handle
+# /notebooks/03_rules.ipynb @D-github-handle
+# /notebooks/06_evaluation.ipynb @D-github-handle

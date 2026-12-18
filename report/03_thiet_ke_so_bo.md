@@ -1,4 +1,4 @@
-<!-- Owner: M1 (tổng hợp từ M2, M4, M5) | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: A (tổng hợp từ B, C, D) | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 3 — Thiết kế sơ bộ
 

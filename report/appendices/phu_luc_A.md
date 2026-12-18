@@ -1,4 +1,4 @@
-<!-- Owner: M1 -->
+<!-- Owner: A -->
 
 # Phụ lục A — Phiếu đăng ký nhóm và đề tài
 
@@ -13,7 +13,7 @@
 
 | STT | Họ và tên | Mã sinh viên | Vai trò trong nhóm |
 |---|---|---|---|
-| 1 | | | Nhóm trưởng (M1) |
-| 2 | | | Dữ liệu và tiền xử lý, trực quan hóa (M2) |
-| 3 | | | Mô hình (M4) |
-| 4 | | | Luật kết hợp và đánh giá (M5) |
+| 1 | | | A — Bối cảnh, phân cụm K-means, tổng hợp báo cáo/slide |
+| 2 | | | B — Tiền xử lý, EDA, mở rộng 1 |
+| 3 | | | C — Mô hình phân lớp, phân tích lỗi |
+| 4 | | | D — Luật kết hợp, đánh giá, ca kiểm thử |

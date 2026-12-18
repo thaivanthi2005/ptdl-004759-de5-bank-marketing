@@ -1,4 +1,4 @@
-<!-- Owner: M1 tổng hợp -->
+<!-- Owner: A tổng hợp -->
 
 # Tài liệu tham khảo và khai báo công cụ AI
 
@@ -9,4 +9,4 @@
 4. <!-- Mã nguồn tham khảo (nếu có) -->
 
 ## Khai báo công cụ AI
-<!-- Tổng hợp từ docs/ai_usage/<Vai>.md: công cụ nào, dùng để làm gì, phần nào; mỗi thành viên tự khai báo và giải thích được phần mình -->
+<!-- Tổng hợp từ docs/ai_usage/<A|B|C|D>.md: công cụ nào, dùng để làm gì, phần nào; mỗi thành viên tự khai báo và giải thích được phần mình -->

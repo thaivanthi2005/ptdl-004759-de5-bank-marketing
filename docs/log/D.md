@@ -1,4 +1,4 @@
-# Nhật ký tiến độ — M1 (Thái Văn Thi)
+# Nhật ký tiến độ — D ([Điền họ tên])
 
 > Mỗi tuần ghi tối thiểu 1 dòng; ghi ngày, việc đã làm, minh chứng (commit/PR/file), khó khăn, kế hoạch tiếp theo.
 > Dùng làm minh chứng Phụ lục C + rubric 6.1/6.2.

@@ -1,4 +1,4 @@
-<!-- Owner: M5 -->
+<!-- Owner: D -->
 
 # Phụ lục D — Bảng ca kiểm thử
 

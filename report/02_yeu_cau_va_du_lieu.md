@@ -1,9 +1,9 @@
-<!-- Owner: M2 | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
+<!-- Owner: B | File này chỉ chủ sở hữu được sửa. Xem report/README.md -->
 
 # Chương 2 — Yêu cầu và dữ liệu
 
 ## 2.1 Yêu cầu phân tích
-<!-- Lấy từ Chương 1 (M1) + yêu cầu dữ liệu/kỹ thuật -->
+<!-- Lấy từ Chương 1 (A) + yêu cầu dữ liệu/kỹ thuật -->
 
 ## 2.2 Nguồn dữ liệu
 <!-- UCI Bank Marketing, bank-full.csv 45.211 x 17; trích dẫn nguồn -->

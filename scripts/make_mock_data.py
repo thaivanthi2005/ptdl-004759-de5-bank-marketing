@@ -7,7 +7,7 @@ Chạy (từ thư mục gốc repo):
 - bank_sample_raw.csv   : 300 dòng mẫu phân tầng từ bank-full.csv, giữ nguyên 17 cột gốc, sep=';'
 - mock_bank_clean.csv   : 300 dòng đúng schema hợp đồng bank_clean (row_id, y 0/1, split,
                           age_group, balance_group) — CHỈ LÀ MOCK, không dùng số liệu báo cáo
-- pred_mock.csv         : dự đoán giả đúng cột row_id, y_true, y_pred, y_proba cho M3/M5 code trước
+- pred_mock.csv         : dự đoán giả đúng cột row_id, y_true, y_pred, y_proba cho C/D code trước
 """
 
 from __future__ import annotations

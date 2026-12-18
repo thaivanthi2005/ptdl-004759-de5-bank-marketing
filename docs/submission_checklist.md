@@ -1,6 +1,6 @@
 # Checklist đối chiếu yêu cầu đề bài (004759 — Đề 5, nhóm 4 người)
 
-> Nguồn: `KTHP_DeBai_BaoCaoChuyenDe_004759.pdf` (để ở thư mục cha). M1 cập nhật trạng thái khi có sản phẩm mới.
+> Nguồn: `KTHP_DeBai_BaoCaoChuyenDe_004759.pdf` (để ở thư mục cha). A cập nhật trạng thái khi có sản phẩm mới.
 > Ký hiệu: `[ ]` chưa làm — `[x]` đã có minh chứng.
 
 ## 0. Điều kiện nhóm & đăng ký
@@ -17,24 +17,24 @@ Tên tệp nén theo mẫu `Lớp_Nhóm_Đề`, ví dụ `D18CNPM1_Nhom03_De5.zi
 
 | # | Sản phẩm | Yêu cầu bắt buộc | Nơi làm trong repo | Người chịu trách nhiệm | Trạng thái |
 |---|---|---|---|---|---|
-| 1 | **Báo cáo thuyết minh** | 20–30 trang A4 **không kể phụ lục**; **PDF + DOCX**; cấu trúc 7 chương: Mở đầu, Yêu cầu & dữ liệu, Thiết kế sơ bộ, Cài đặt, Kiểm thử & đánh giá, Kết luận, Quản lý nhóm; Tài liệu tham khảo + phụ lục. Times New Roman 13, giãn dòng 1,3; hình/bảng đánh số, có chú thích, được nhắc trong bài; ghi nguồn dữ liệu/tài liệu/mã nguồn; khai báo AI trong phụ lục | `report/*.md` → xuất `report/export/` (DOCX + PDF) | M1 format/tổng hợp; mỗi người viết phần mình; M5 tổng hợp Chương 5 | [ ] |
-| 2 | **Mã nguồn** | Notebook hoặc chương trình Python **chạy lại được từ dữ liệu gốc đến kết quả cuối**; có **README hướng dẫn chạy** + **danh sách thư viện**; mọi số liệu/hình trong báo cáo phải sinh từ mã nguồn đã nộp | `notebooks/01→08`, `src/`, `scripts/`, `README.md`, `requirements.txt` | M1 chạy lại/chốt; mỗi người giữ file mình | [ ] |
-| 3 | **Dữ liệu** | Dữ liệu đã làm sạch + **từ điển dữ liệu** (CSV/Parquet); dữ liệu gốc hoặc **liên kết tải** nếu tệp lớn | `data/processed/bank_clean_v1.parquet`, `data_dictionary.csv`; `data/raw/README.md` + `scripts/download_data.py` | M2 | [ ] |
-| 4 | **Slide trình bày** | **10–12 slide**: bài toán, dữ liệu, kết quả chính, bài học rút ra, phân công; định dạng **PDF hoặc PPTX** | `slides/README.md` → `slides/export/` | M1 giữ file cuối; mỗi người gửi 2 slide phần mình | [ ] |
-| 5 | **Hồ sơ làm việc nhóm** | Phiếu đăng ký (A), kế hoạch & phân công (B), **nhật ký tiến độ hằng tuần**, **bảng rủi ro**, **bảng tự đánh giá đóng góp có xác nhận của cả nhóm** (C); kèm Phụ lục D (ca kiểm thử) trong báo cáo | `report/appendices/phu_luc_A/B/C/D.md`; `docs/log/`, `docs/risk_register.md` | M1 (A, B, C); M5 (D); cả nhóm xác nhận C | [ ] |
+| 1 | **Báo cáo thuyết minh** | 20–30 trang A4 **không kể phụ lục**; **PDF + DOCX**; cấu trúc 7 chương: Mở đầu, Yêu cầu & dữ liệu, Thiết kế sơ bộ, Cài đặt, Kiểm thử & đánh giá, Kết luận, Quản lý nhóm; Tài liệu tham khảo + phụ lục. Times New Roman 13, giãn dòng 1,3; hình/bảng đánh số, có chú thích, được nhắc trong bài; ghi nguồn dữ liệu/tài liệu/mã nguồn; khai báo AI trong phụ lục | `report/*.md` → xuất `report/export/` (DOCX + PDF) | A format/tổng hợp; mỗi người viết phần mình; D tổng hợp Chương 5 | [ ] |
+| 2 | **Mã nguồn** | Notebook hoặc chương trình Python **chạy lại được từ dữ liệu gốc đến kết quả cuối**; có **README hướng dẫn chạy** + **danh sách thư viện**; mọi số liệu/hình trong báo cáo phải sinh từ mã nguồn đã nộp | `notebooks/01→08`, `src/`, `scripts/`, `README.md`, `requirements.txt` | A chạy lại/chốt; mỗi người giữ file mình | [ ] |
+| 3 | **Dữ liệu** | Dữ liệu đã làm sạch + **từ điển dữ liệu** (CSV/Parquet); dữ liệu gốc hoặc **liên kết tải** nếu tệp lớn | `data/processed/bank_clean_v1.parquet`, `data_dictionary.csv`; `data/raw/README.md` + `scripts/download_data.py` | B | [ ] |
+| 4 | **Slide trình bày** | **10–12 slide**: bài toán, dữ liệu, kết quả chính, bài học rút ra, phân công; định dạng **PDF hoặc PPTX** | `slides/README.md` → `slides/export/` | A giữ file cuối; mỗi người gửi 2 slide phần mình | [ ] |
+| 5 | **Hồ sơ làm việc nhóm** | Phiếu đăng ký (A), kế hoạch & phân công (B), **nhật ký tiến độ hằng tuần**, **bảng rủi ro**, **bảng tự đánh giá đóng góp có xác nhận của cả nhóm** (C); kèm Phụ lục D (ca kiểm thử) trong báo cáo | `report/appendices/phu_luc_A/B/C/D.md`; `docs/log/`, `docs/risk_register.md` | A (A, B, C); D (D); cả nhóm xác nhận C | [ ] |
 
 ## 2. Tám khối nội dung bắt buộc A–H
 
 | Khối | Yêu cầu tối thiểu theo đề | Nơi thể hiện | Người | Trạng thái |
 |---|---|---|---|---|
-| **A** | Bối cảnh, người dùng, ≥3 câu hỏi phân tích; chọn CRISP-DM/KDD/SEMMA và giải thích áp dụng | `report/01_mo_dau.md`, `03_thiet_ke_so_bo.md`, Phụ lục A | M1 | [ ] |
-| **B** | Từ điển dữ liệu + thống kê mô tả; làm sạch (thiếu, ngoại lai, trùng lặp, không nhất quán) có **số liệu trước/sau**; ≥1 tích hợp/chuyển hóa (chuẩn hóa, rời rạc hóa, mã hóa); giảm chiều/chọn thuộc tính; lưu dữ liệu sạch ra tệp riêng | `notebooks/01_preprocess.ipynb`, `src/preprocess.py`, `data/processed/` | M2 | [ ] |
-| **C** | ≥8 biểu đồ thuộc ≥4 loại (phân bố, quan hệ, so sánh nhóm/thời gian, kết quả mô hình); mỗi hình có tiêu đề, nhãn trục, đơn vị, 1 nhận xét | `notebooks/02_eda.ipynb` + hình từng khối trong `outputs/figures/`; `report/04b_truc_quan_hoa.md` | M2 chủ trì; mỗi chủ khối tự vẽ hình kết quả | [ ] |
-| **D** | Apriori/FP-growth (mlxtend); luật có support, confidence, lift; diễn giải ≥5 luật (nhóm làm 8–10); phân tích tương quan giữa các thuộc tính | `notebooks/03_rules.ipynb`, `src/rules.py`, `report/04c_luat_ket_hop.md` | M5 | [ ] |
-| **E** | ≥2 mô hình đã học ở Chương 4 (nhóm làm ≥3: LR, Decision Tree, Random Forest) cho cùng bài toán; chia train/test hợp lý; điều chỉnh ≥1 tham số và so sánh | `notebooks/04_classification.ipynb`, `src/models.py`, `report/04d_phan_lop.md` | M4 | [ ] |
-| **F** | ≥1 kỹ thuật Chương 5 phù hợp; giải thích cách chọn tham số (số cụm k…); nhóm làm K-means + elbow/silhouette | `notebooks/05_clustering.ipynb`, `src/clustering.py`, `report/04e_phan_cum.md` | M1 | [ ] |
-| **G** | Độ đo phù hợp từng kỹ thuật; **bảng ca kiểm thử** (dữ liệu kiểm thử, kết quả mong đợi, kết quả thực tế); phân tích lỗi và đề xuất điều chỉnh | `notebooks/04b_error_analysis.ipynb`, `06_evaluation.ipynb`, `src/evaluate.py`, Phụ lục D | M4 + M5 | [ ] |
-| **H** | Kế hoạch, phân công, **nhật ký tiến độ hằng tuần**, bảng rủi ro, tự đánh giá đóng góp; báo cáo thuyết minh, slide, demo chạy được | `docs/`, `report/07_quan_ly_nhom.md`, `slides/`, repo | M1 + cả nhóm | [ ] |
+| **A** | Bối cảnh, người dùng, ≥3 câu hỏi phân tích; chọn CRISP-DM/KDD/SEMMA và giải thích áp dụng | `report/01_mo_dau.md`, `03_thiet_ke_so_bo.md`, Phụ lục A | A | [ ] |
+| **B** | Từ điển dữ liệu + thống kê mô tả; làm sạch (thiếu, ngoại lai, trùng lặp, không nhất quán) có **số liệu trước/sau**; ≥1 tích hợp/chuyển hóa (chuẩn hóa, rời rạc hóa, mã hóa); giảm chiều/chọn thuộc tính; lưu dữ liệu sạch ra tệp riêng | `notebooks/01_preprocess.ipynb`, `src/preprocess.py`, `data/processed/` | B | [ ] |
+| **C** | ≥8 biểu đồ thuộc ≥4 loại (phân bố, quan hệ, so sánh nhóm/thời gian, kết quả mô hình); mỗi hình có tiêu đề, nhãn trục, đơn vị, 1 nhận xét | `notebooks/02_eda.ipynb` + hình từng khối trong `outputs/figures/`; `report/04b_truc_quan_hoa.md` | B chủ trì; mỗi chủ khối tự vẽ hình kết quả | [ ] |
+| **D** | Apriori/FP-growth (mlxtend); luật có support, confidence, lift; diễn giải ≥5 luật (nhóm làm 8–10); phân tích tương quan giữa các thuộc tính | `notebooks/03_rules.ipynb`, `src/rules.py`, `report/04c_luat_ket_hop.md` | D | [ ] |
+| **E** | ≥2 mô hình đã học ở Chương 4 (nhóm làm ≥3: LR, Decision Tree, Random Forest) cho cùng bài toán; chia train/test hợp lý; điều chỉnh ≥1 tham số và so sánh | `notebooks/04_classification.ipynb`, `src/models.py`, `report/04d_phan_lop.md` | C | [ ] |
+| **F** | ≥1 kỹ thuật Chương 5 phù hợp; giải thích cách chọn tham số (số cụm k…); nhóm làm K-means + elbow/silhouette | `notebooks/05_clustering.ipynb`, `src/clustering.py`, `report/04e_phan_cum.md` | A | [ ] |
+| **G** | Độ đo phù hợp từng kỹ thuật; **bảng ca kiểm thử** (dữ liệu kiểm thử, kết quả mong đợi, kết quả thực tế); phân tích lỗi và đề xuất điều chỉnh | `notebooks/04b_error_analysis.ipynb`, `06_evaluation.ipynb`, `src/evaluate.py`, Phụ lục D | C + D | [ ] |
+| **H** | Kế hoạch, phân công, **nhật ký tiến độ hằng tuần**, bảng rủi ro, tự đánh giá đóng góp; báo cáo thuyết minh, slide, demo chạy được | `docs/`, `report/07_quan_ly_nhom.md`, `slides/`, repo | A + cả nhóm | [ ] |
 
 ## 3. Yêu cầu riêng Đề 5 (bắt buộc kiểm tra)
 
