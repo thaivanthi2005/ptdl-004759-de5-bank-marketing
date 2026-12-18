@@ -2,10 +2,10 @@
 
 Thư mục này ban đầu trống. M2 sẽ tạo:
 
-| File | Mô tả | Deadline |
-|---|---|---|
-| `bank_clean_v1.parquet` | Dữ liệu sạch theo dòng, đúng hợp đồng `docs/contracts.md` mục 2 | Đầu tuần 2 |
-| `data_dictionary.csv` | Từ điển dữ liệu: `column, dtype, description, unit, allowed_values, missing_semantics, role` | Bản nháp cuối tuần 1; chốt cùng v1 |
+| File | Mô tả |
+|---|---|
+| `bank_clean_v1.parquet` | Dữ liệu sạch theo dòng, đúng hợp đồng `docs/contracts.md` mục 2 |
+| `data_dictionary.csv` | Từ điển dữ liệu: `column, dtype, description, unit, allowed_values, missing_semantics, role` |
 
 Quy tắc:
 - `row_id` = index gốc 0-based trong `bank-full.csv`.

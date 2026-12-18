@@ -26,7 +26,7 @@
 | 5.2 Độ đo phù hợp và bảng so sánh các mô hình | 0,5 | Nhóm | G | M5 | `06_evaluation.ipynb`, `report/05a_kiem_thu_danh_gia.md` | [ ] |
 | 5.3 Phân tích lỗi; đề xuất và thử điều chỉnh để cải thiện độ chính xác; trả lời các câu hỏi phân tích | 0,5 | Nhóm | G, A | M4, M1 | `04b_error_analysis.ipynb`, `report/05b_phan_tich_loi.md`, `06_ket_luan.md` | [ ] |
 | **6. Quản lý dự án, phối hợp nhóm và trách nhiệm cá nhân (15%)** | 1,5 | Nhóm + cá nhân | | | | |
-| 6.1 Kế hoạch, phân công, nhật ký tiến độ, quản lý rủi ro | 0,75 | Nhóm | H | M1 | `docs/team.md`, `docs/plan_4_nguoi.md`, `docs/log/`, `docs/progress/`, `docs/risk_register.md`, Phụ lục B | [ ] |
+| 6.1 Kế hoạch, phân công, nhật ký tiến độ, quản lý rủi ro | 0,75 | Nhóm | H | M1 | `docs/team.md`, `docs/phan_cong.md`, `docs/log/`, `docs/risk_register.md`, Phụ lục B | [ ] |
 | 6.2 Đóng góp cá nhân có minh chứng: phần việc, sản phẩm, lịch sử mã nguồn, bảng tự đánh giá được nhóm xác nhận | 0,75 | Cá nhân | H | cả nhóm | commit/PR/Issue theo tài khoản GitHub; `docs/qa/`, `docs/ai_usage/`; Phụ lục C có xác nhận | [ ] |
 | **7. Báo cáo thuyết minh, trình bày/demo và vấn đáp (15%)** | 1,5 | Nhóm + cá nhân | | | | |
 | 7.1 Báo cáo thuyết minh đầy đủ, cấu trúc logic, có trích dẫn nguồn | 0,5 | Nhóm | A–H | M1 + cả nhóm | `report/` → DOCX + PDF; appendices/tài liệu tham khảo | [ ] |

@@ -17,7 +17,7 @@ Trên GitHub:
    - Require approvals: 1;
    - Không cho force push / xóa nhánh.
 3. Sửa `.github/CODEOWNERS` thay các `@...-handle` bằng username GitHub thật rồi commit vào `develop`.
-4. Tạo Issues theo tuần + Milestones (Mốc 1–4), assign người, ghi branch + sản phẩm + deadline.
+4. Tạo Issues theo đầu việc, assign người, ghi branch + sản phẩm cần bàn giao.
 5. Cập nhật `docs/team.md` với tên/MSSV/GitHub thật của cả nhóm.
 
 ## 2. Mỗi thành viên bắt đầu
@@ -54,15 +54,15 @@ git push -u origin feat/<branch-cua-minh>
 - Reviewer approve → merge bằng **Create a merge commit** (không squash) → xóa branch trên GitHub.
 - Sau khi merge: `git switch develop && git pull`, tạo branch mới cho task kế tiếp từ `develop`.
 
-## 4. Chia nhánh theo task, không ôm 1 branch 4 tuần
+## 4. Chia nhánh theo task, không ôm branch quá lâu
 
 - Branch ban đầu đã tạo sẵn cho task đầu tiên của mỗi người.
 - Task tiếp theo tạo branch mới từ `develop` mới nhất: `feat/c-eda`, `feat/ext1-two-versions`, `feat/f-clustering`, `feat/g-error-analysis`, `feat/g-evaluation`, `docs/h-...`.
-- Nếu branch cũ đã lỡ làm nhiều thứ: tách PR nhỏ nếu được, hoặc ít nhất đừng để quá 2–3 ngày không PR.
+- Nếu branch cũ đã lỡ làm nhiều thứ: tách PR nhỏ nếu được; xong việc nào mở PR việc đó, đừng để branch treo lâu.
 
 ## 5. Xử lý xung đột & bất biến
 
-- **Notebook**: mỗi notebook một chủ. Trước khi commit xóa output (Clear All Outputs) để tránh conflict; cuối tuần 4 M1 chạy lại toàn bộ và commit bản có output. Không commit output rác.
+- **Notebook**: mỗi notebook một chủ. Trước khi commit xóa output (Clear All Outputs) để tránh conflict; khi chốt báo cáo M1 chạy lại toàn bộ và commit bản có output. Không commit output rác.
 - **File dùng chung**: `config.py`, `preprocess.py`, `viz.py`, `pred_final.csv`, `bank_clean_v1.parquet` — không sửa nếu không phải chủ. Muốn đổi: Issue + tag cả nhóm + M1 đồng ý; ưu tiên chỉ thêm, không đổi chữ ký cũ.
 - **Rebase conflict**: báo chủ file, không tự ý chọn bừa “accept incoming/current”; nhờ chủ file quyết định.
 - **Recycle**: không `git push --force` lên nhánh chung.
@@ -76,8 +76,8 @@ docs(report): viet muc 05b phan tich loi
 chore(repo): cap nhat requirements
 ```
 
-## 7. Nếu một người chậm tiến độ
+## 7. Nếu một người bị chậm hoặc vắng
 
-- Ngày 1: nhắc trực tiếp + kiểm tra commit/PR.
-- Quá 2 ngày không có commit/PR hoặc không phản hồi: mở Issue, ghi vào `docs/log/M1.md` (nhật ký tuần), xin **bản partial/stub** để người khác chạy tiếp bằng mock; tái phân công phần còn lại, cập nhật `docs/team.md` và Phụ lục C.
-- Không tự sửa file của người chậm khi chưa có thỏa thuận; nếu tiếp quản thì ghi rõ trên Issue ai làm phần nào để giữ minh chứng đóng góp.
+- Nhắc trực tiếp và kiểm tra commit/PR trên branch của người đó.
+- Nếu chưa có tiến triển hoặc không phản hồi: mở Issue, ghi vào `docs/log/M1.md`, xin **bản partial/stub** để người khác chạy tiếp bằng mock; tái phân công phần còn lại, cập nhật `docs/team.md` và Phụ lục C.
+- Không tự sửa file của người khác khi chưa có thỏa thuận; nếu tiếp quản thì ghi rõ trên Issue ai làm phần nào để giữ minh chứng đóng góp.

@@ -1,6 +1,6 @@
 # Checklist đối chiếu yêu cầu đề bài (004759 — Đề 5, nhóm 4 người)
 
-> Nguồn: `KTHP_DeBai_BaoCaoChuyenDe_004759.pdf` (để ở thư mục cha). M1 cập nhật trạng thái mỗi tuần.
+> Nguồn: `KTHP_DeBai_BaoCaoChuyenDe_004759.pdf` (để ở thư mục cha). M1 cập nhật trạng thái khi có sản phẩm mới.
 > Ký hiệu: `[ ]` chưa làm — `[x]` đã có minh chứng.
 
 ## 0. Điều kiện nhóm & đăng ký
@@ -21,7 +21,7 @@ Tên tệp nén theo mẫu `Lớp_Nhóm_Đề`, ví dụ `D18CNPM1_Nhom03_De5.zi
 | 2 | **Mã nguồn** | Notebook hoặc chương trình Python **chạy lại được từ dữ liệu gốc đến kết quả cuối**; có **README hướng dẫn chạy** + **danh sách thư viện**; mọi số liệu/hình trong báo cáo phải sinh từ mã nguồn đã nộp | `notebooks/01→08`, `src/`, `scripts/`, `README.md`, `requirements.txt` | M1 chạy lại/chốt; mỗi người giữ file mình | [ ] |
 | 3 | **Dữ liệu** | Dữ liệu đã làm sạch + **từ điển dữ liệu** (CSV/Parquet); dữ liệu gốc hoặc **liên kết tải** nếu tệp lớn | `data/processed/bank_clean_v1.parquet`, `data_dictionary.csv`; `data/raw/README.md` + `scripts/download_data.py` | M2 | [ ] |
 | 4 | **Slide trình bày** | **10–12 slide**: bài toán, dữ liệu, kết quả chính, bài học rút ra, phân công; định dạng **PDF hoặc PPTX** | `slides/README.md` → `slides/export/` | M1 giữ file cuối; mỗi người gửi 2 slide phần mình | [ ] |
-| 5 | **Hồ sơ làm việc nhóm** | Phiếu đăng ký (A), kế hoạch & phân công (B), **nhật ký tiến độ hằng tuần**, **bảng rủi ro**, **bảng tự đánh giá đóng góp có xác nhận của cả nhóm** (C); kèm Phụ lục D (ca kiểm thử) trong báo cáo | `report/appendices/phu_luc_A/B/C/D.md`; `docs/log/`, `docs/progress/`, `docs/risk_register.md` | M1 (A, B, C); M5 (D); cả nhóm xác nhận C | [ ] |
+| 5 | **Hồ sơ làm việc nhóm** | Phiếu đăng ký (A), kế hoạch & phân công (B), **nhật ký tiến độ hằng tuần**, **bảng rủi ro**, **bảng tự đánh giá đóng góp có xác nhận của cả nhóm** (C); kèm Phụ lục D (ca kiểm thử) trong báo cáo | `report/appendices/phu_luc_A/B/C/D.md`; `docs/log/`, `docs/risk_register.md` | M1 (A, B, C); M5 (D); cả nhóm xác nhận C | [ ] |
 
 ## 2. Tám khối nội dung bắt buộc A–H
 
@@ -47,17 +47,14 @@ Tên tệp nén theo mẫu `Lớp_Nhóm_Đề`, ví dụ `D18CNPM1_Nhom03_De5.zi
 - [ ] **G:** precision, recall, F1 lớp `yes` + ma trận nhầm lẫn; so sánh với cách gọi ngẫu nhiên; phân tích các ca dự đoán sai.
 - [ ] **Mở rộng 1 (nhóm 4 người cần ≥1):** so sánh kết quả trên hai phiên bản dữ liệu `bank-full` vs `bank-additional-full`; nêu rõ khác biệt schema (`balance`, `day` vs `day_of_week` + 5 biến vĩ mô).
 
-## 4. Tiến độ & minh chứng mốc
+## 4. Minh chứng cần lưu trong hồ sơ nhóm
 
-| Mốc | Thời hạn | Việc cần hoàn thành | Sản phẩm nộp | Template |
-|---|---|---|---|---|
-| 1 | Hết tuần 1 | Lập nhóm, chọn đề, khảo sát dữ liệu, câu hỏi phân tích, kế hoạch & phân công | **Phụ lục A; Phụ lục B + bảng rủi ro** | `report/appendices/phu_luc_A.md`, `phu_luc_B.md`, `docs/risk_register.md` |
-| 2 | Hết tuần 2 | Khối B, C, D | **Báo cáo tiến độ 1 (1–2 trang) + notebook** | `docs/progress/bao_cao_tien_do_1.md` |
-| 3 | Hết tuần 3 | Khối E, F, G | **Báo cáo tiến độ 2 (1–2 trang) + bản nháp báo cáo** | `docs/progress/bao_cao_tien_do_2.md` |
-| 4 | Trước buổi báo cáo 2 ngày | Hoàn thiện báo cáo, mã nguồn, slide; chạy thử demo | **Tệp nén sản phẩm cuối** | checklist mục 1 |
-| 5 | Buổi thi kết thúc học phần | Trình bày + demo 10 phút; vấn đáp 5–10 phút | Cả nhóm có mặt; mỗi thành viên trình bày phần mình | — |
-
-> Hai báo cáo tiến độ là minh chứng chấm tiêu chí quản lý dự án và phối hợp nhóm (rubric 6.1). Nhớ nộp đúng hạn và lưu bản trong zip cuối.
+- Phụ lục A (phiếu đăng ký nhóm, đề tài, ≥3 câu hỏi phân tích) và Phụ lục B (phân công + bảng rủi ro).
+- Nhật ký tiến độ của từng thành viên: [`log/`](log/) và bảng rủi ro [`risk_register.md`](risk_register.md).
+- Báo cáo tiến độ (1–2 trang, kèm notebook/bản nháp) theo mốc giảng viên yêu cầu.
+- Bảng tự đánh giá đóng góp có xác nhận của cả nhóm (Phụ lục C) kèm minh chứng commit/PR/Issue.
+- Bảng ca kiểm thử (Phụ lục D).
+- Buổi báo cáo: trình bày + demo 10 phút, vấn đáp 5–10 phút; mỗi thành viên trình bày phần mình và trả lời ≥2 câu (1 câu phần mình + 1 câu chung).
 
 ## 5. Quy định khác cần nhớ
 

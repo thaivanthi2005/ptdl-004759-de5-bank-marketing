@@ -1,4 +1,4 @@
-# Hợp đồng dữ liệu, API và quy ước (FREEZE cuối tuần 1)
+# Hợp đồng dữ liệu, API và quy ước
 
 > Mọi người đọc file này trước khi code. Muốn đổi hợp đồng: mở Issue, tag cả nhóm, M1 đồng ý, cập nhật file này + version.
 > Nguyên tắc: **chỉ thêm, không phá vỡ** chữ ký/cột đang có.
@@ -56,8 +56,7 @@ get_preprocessor(strategy: str = "keep_unknown") -> sklearn.compose.ColumnTransf
   - `y_pred`: 0/1 tại ngưỡng đã chọn bằng CV trên train (không chọn threshold trên test).
   - `y_proba`: xác suất lớp yes ∈ [0, 1].
 - Ghi rõ model + threshold của bản final trong `outputs/predictions/README.md` hoặc `metrics.json`.
-- M5 và M1 chỉ đọc, không sửa. Muốn M4 chạy lại: mở Issue.
-- Thời hạn: baseline cuối tuần 2; `pred_final.csv` **đầu tuần 3**; sau đó chỉ rerun nếu có lỗi.
+- M5 và M1 chỉ đọc, không sửa. Muốn M4 chạy lại: mở Issue; sau khi chốt chỉ rerun nếu có lỗi.
 
 ## 5. Luật kết hợp — chủ: M5, `src/rules.py`
 
@@ -91,16 +90,4 @@ get_preprocessor(strategy: str = "keep_unknown") -> sklearn.compose.ColumnTransf
 1. Mở Issue gắn nhãn `contract`.
 2. Tag cả nhóm; M1 xác nhận.
 3. Cập nhật file này + version (nếu đổi schema/pred: `DATA_VERSION`).
-4. Ai bị ảnh hưởng rerun; ghi vào log tuần.
-
-## 9. Deadline chốt cho nhóm 4 người
-
-| Thời điểm | Việc |
-|---|---|
-| Cuối tuần 1 | Phụ lục A, B; config + API/mock freeze; mỗi người có branch và task rõ ràng |
-| Đầu tuần 2 | M2 giao `bank_clean_v1.parquet` + `data_dictionary.csv` |
-| Cuối tuần 2 | M4 baseline (`pred_*.csv`); báo cáo tiến độ 1 + notebook B, C, D |
-| Đầu tuần 3 | M4 chốt `pred_final.csv`; M5 bắt đầu G trên bản final |
-| Cuối tuần 3 | Mọi người xong file `.md` báo cáo; M5 tổng hợp Chương 5; báo cáo tiến độ 2 + bản nháp |
-| Ngày 2 tuần 4 | Code freeze; M1 ghép/format DOCX–PDF, slide, chạy lại từ raw, zip |
-| Trước buổi báo cáo 2 ngày | Nộp zip `Lớp_Nhóm_De5.zip` |
+4. Ai bị ảnh hưởng rerun; ghi vào `docs/log/<Vai>.md`.

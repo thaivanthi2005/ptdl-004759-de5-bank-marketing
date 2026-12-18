@@ -21,14 +21,14 @@
 | M5 | `src/rules.py`, `src/evaluate.py`, `notebooks/03_rules.ipynb`, `06_evaluation.ipynb`, `report/04c_*`, `05a_*`, `report/appendices/phu_luc_D.md` | `outputs/predictions/`, `data/processed/` |
 
 - File dùng chung khác: mỗi người tự ghi `docs/log/<Vai>.md`, `docs/qa/<Vai>.md`, `docs/ai_usage/<Vai>.md`.
-- `docs/contracts.md`, `docs/plan_4_nguoi.md`, `docs/risk_register.md`: M1 cập nhật sau khi cả nhóm thống nhất (mọi người góp ý qua Issue/PR).
+- `docs/contracts.md`, `docs/phan_cong.md`, `docs/risk_register.md`: M1 cập nhật sau khi cả nhóm thống nhất (mọi người góp ý qua Issue/PR).
 - `requirements.txt`: M1 duyệt thay đổi (mở PR nhỏ hoặc Issue).
 
 ## Nhánh Git
 
 | Nhánh | Vai | Mục đích | Trạng thái ban đầu |
 |---|---|---|---|
-| `main` | M1 | Bản chốt mốc | có commit khởi tạo |
+| `main` | M1 | Bản chốt ổn định | có commit khởi tạo |
 | `develop` | cả nhóm | Nhánh tích hợp | tạo từ `main` |
 | `feat/a-problem` | M1 | Khối A: bối cảnh, câu hỏi, CRISP-DM | tạo sẵn |
 | `feat/b-preprocess` | M2 | Khối B: tiền xử lý | tạo sẵn |

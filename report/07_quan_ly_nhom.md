@@ -3,10 +3,10 @@
 # Chương 7 — Quản lý công việc nhóm
 
 ## 7.1 Kế hoạch và phân công
-<!-- Tóm tắt docs/team.md + docs/plan_4_nguoi.md -->
+<!-- Tóm tắt docs/team.md + docs/phan_cong.md -->
 
 ## 7.2 Nhật ký tiến độ
-<!-- Tóm tắt tiến độ 4 tuần + mốc; link docs/log/ -->
+<!-- Tóm tắt nhật ký trong docs/log/ + bảng rủi ro -->
 
 ## 7.3 Quản lý rủi ro
 <!-- Tóm tắt docs/risk_register.md -->

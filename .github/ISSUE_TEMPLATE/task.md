@@ -1,6 +1,6 @@
 ---
 name: Task / công việc
-about: Tạo task cho một khối hoặc một mốc tiến độ
+about: Tạo task cho một khối hoặc một đầu việc
 title: "[M?][Khối ?] "
 labels: task
 assignees: ""
@@ -23,9 +23,9 @@ assignees: ""
 - [ ] Không có `duration` trong model/rules/clustering
 - [ ] Không fit transform trên test
 - [ ] Đã mở PR, reviewer approve, merge vào `develop` (không squash)
-- [ ] Ghi nhật ký tuần `docs/log/<Vai>.md`
+- [ ] Ghi nhật ký `docs/log/<Vai>.md`
 
-## Deadline
+## Ghi chú
 - ...
 
 ## Hỗ trợ / người review
