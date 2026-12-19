@@ -48,7 +48,7 @@ bank-marketing/
 ├─ tests/               # smoke test contract cơ bản (pytest)
 ├─ outputs/             # figures/, tables/, predictions/ (sinh từ code)
 ├─ report/              # mỗi người viết .md riêng; appendices/; README quy ước
-├─ docs/                # contracts.md, team.md, phan_cong.md, git_workflow.md, log/, qa/, ai_usage/
+├─ docs/                # contracts.md, team.md, phan_cong.md, git_workflow.md, log/, ai_usage/
 ├─ slides/              # A giữ file cuối (không commit pptx)
 ├─ requirements.txt
 ├─ README.md
@@ -86,7 +86,7 @@ python scripts/verify_setup.py
 6. **KHÔNG dùng `duration`** trong mô hình, luật kết hợp, phân cụm. `unknown` là thiếu; `pdays = -1` là chưa liên hệ (không phải thiếu).
 7. Không commit raw data, file DOCX/PPTX, output rác; xóa output notebook trước khi commit (A chạy lại toàn bộ khi chốt báo cáo).
 8. Mọi hình lưu theo quy ước `outputs/figures/fig_<block>_<nn>_<desc>.png`; bảng `outputs/tables/tbl_<block>_<desc>.csv`.
-9. Ghi nhật ký vào `docs/log/<A|B|C|D>.md`; ghi dùng AI vào `docs/ai_usage/<A|B|C|D>.md`; soạn Q&A vào `docs/qa/<A|B|C|D>.md`.
+9. Ghi nhật ký vào `docs/log/<A|B|C|D>.md`; ghi dùng AI vào `docs/ai_usage/<A|B|C|D>.md`.
 10. Commit nhỏ, thông điệp rõ: `feat(B): ...`, `fix(D): ...`, `docs(report): ...`; đặt đúng `user.name` / `user.email` GitHub của mình.
 
 Chi tiết Git: [`docs/git_workflow.md`](docs/git_workflow.md).

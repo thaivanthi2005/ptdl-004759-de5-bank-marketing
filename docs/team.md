@@ -19,7 +19,7 @@
 | C | `src/models.py`, `notebooks/04_classification.ipynb`, `04b_error_analysis.ipynb`, `outputs/predictions/`, `report/04d_*`, `05b_*` | `data/processed/`, `src/preprocess.py` |
 | D | `src/rules.py`, `src/evaluate.py`, `notebooks/03_rules.ipynb`, `06_evaluation.ipynb`, `report/04c_*`, `05a_*`, `report/appendices/phu_luc_D.md` | `outputs/predictions/`, `data/processed/` |
 
-- File dùng chung khác: mỗi người tự ghi `docs/log/<A|B|C|D>.md`, `docs/qa/<A|B|C|D>.md`, `docs/ai_usage/<A|B|C|D>.md`.
+- File dùng chung khác: mỗi người tự ghi `docs/log/<A|B|C|D>.md`, `docs/ai_usage/<A|B|C|D>.md`.
 - `docs/contracts.md`, `docs/phan_cong.md`, `docs/risk_register.md`: A cập nhật sau khi cả nhóm thống nhất (mọi người góp ý qua Issue/PR).
 - `requirements.txt`: A duyệt thay đổi (mở PR nhỏ hoặc Issue).
 

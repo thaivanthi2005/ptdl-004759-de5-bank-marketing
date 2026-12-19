@@ -27,11 +27,11 @@
 | 5.3 Phân tích lỗi; đề xuất và thử điều chỉnh để cải thiện độ chính xác; trả lời các câu hỏi phân tích | 0,5 | Nhóm | G, A | C, A | `04b_error_analysis.ipynb`, `report/05b_phan_tich_loi.md`, `06_ket_luan.md` | [ ] |
 | **6. Quản lý dự án, phối hợp nhóm và trách nhiệm cá nhân (15%)** | 1,5 | Nhóm + cá nhân | | | | |
 | 6.1 Kế hoạch, phân công, nhật ký tiến độ, quản lý rủi ro | 0,75 | Nhóm | H | A | `docs/team.md`, `docs/phan_cong.md`, `docs/log/`, `docs/risk_register.md`, Phụ lục B | [ ] |
-| 6.2 Đóng góp cá nhân có minh chứng: phần việc, sản phẩm, lịch sử mã nguồn, bảng tự đánh giá được nhóm xác nhận | 0,75 | Cá nhân | H | cả nhóm | commit/PR/Issue theo tài khoản GitHub; `docs/qa/`, `docs/ai_usage/`; Phụ lục C có xác nhận | [ ] |
+| 6.2 Đóng góp cá nhân có minh chứng: phần việc, sản phẩm, lịch sử mã nguồn, bảng tự đánh giá được nhóm xác nhận | 0,75 | Cá nhân | H | cả nhóm | commit/PR/Issue theo tài khoản GitHub; `docs/ai_usage/`; Phụ lục C có xác nhận | [ ] |
 | **7. Báo cáo thuyết minh, trình bày/demo và vấn đáp (15%)** | 1,5 | Nhóm + cá nhân | | | | |
 | 7.1 Báo cáo thuyết minh đầy đủ, cấu trúc logic, có trích dẫn nguồn | 0,5 | Nhóm | A–H | A + cả nhóm | `report/` → DOCX + PDF; appendices/tài liệu tham khảo | [ ] |
 | 7.2 Trình bày rõ ràng và demo chạy được trong buổi báo cáo | 0,25 | Nhóm | H | A + cả nhóm | `slides/` 10–12 slide; demo chạy lại từ raw | [ ] |
-| 7.3 Vấn đáp: trả lời chính xác, thể hiện hiểu biết và vai trò thực hiện | 0,75 | Cá nhân | H | từng người | `docs/qa/` (5 câu phần mình + câu chung); mock vấn đáp | [ ] |
+| 7.3 Vấn đáp: trả lời chính xác, thể hiện hiểu biết và vai trò thực hiện | 0,75 | Cá nhân | H | từng người | mock vấn đáp | [ ] |
 | **Tổng** | **10,0** | **Nhóm 8,5 + cá nhân 1,5** | | | | |
 
 ## Ghi chú khi vấn đáp (đề bài)

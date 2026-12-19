@@ -14,7 +14,7 @@
 | R7 | Môi trường/libraries khác phiên bản (pandas/sklearn/pyarrow) → kết quả lệch, notebook lỗi | Trung bình | Trung bình | Pin `requirements.txt`; `scripts/verify_setup.py`; chạy thử trên máy khác/Colab trước khi nộp | A | Đang theo dõi |
 | R8 | Tuning/luật kết hợp chạy lâu hoặc ra quá ít/quá nhiều luật | Trung bình | Trung bình | Giới hạn không gian tham số, timebox; thử vài ngưỡng support; dùng sample khi thử nhanh | C / D | Đang theo dõi |
 | R9 | Báo cáo vượt 30 trang hoặc trễ khâu ghép DOCX/PDF/slide/zip | Trung bình | Cao | Page budget từng chương; template + đánh số sớm; chốt text trước, để buffer trước hạn nộp | A / D | Đang theo dõi |
-| R10 | Điểm cá nhân thấp do không giải thích được code phần mình | Thấp | Cao | Họp giải thích code; `docs/qa/` mỗi người 5 Q&A; mock vấn đáp; commit bằng tài khoản thật | cả nhóm | Đang theo dõi |
+| R10 | Điểm cá nhân thấp do không giải thích được code phần mình | Thấp | Cao | Họp giải thích code; mock vấn đáp; commit bằng tài khoản thật | cả nhóm | Đang theo dõi |
 
 ## Lịch sử cập nhật
 
