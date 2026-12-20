@@ -1,0 +1,3 @@
+split,n_rows,pct_total,n_yes,yes_pct
+train,36168,80.0,4231,11.698
+test,9043,20.0,1058,11.7

@@ -1,0 +1,24 @@
+column,in_bank_full,in_bank_additional,note
+age,Có,Có,Cột chung
+balance,Có,Không,Chỉ có ở bank-full
+campaign,Có,Có,Cột chung
+cons.conf.idx,Không,Có,Biến vĩ mô / thời gian bổ sung ở additional
+cons.price.idx,Không,Có,Biến vĩ mô / thời gian bổ sung ở additional
+contact,Có,Có,Cột chung
+day,Có,Không,Chỉ có ở bank-full
+day_of_week,Không,Có,Biến vĩ mô / thời gian bổ sung ở additional
+default,Có,Có,Cột chung
+duration,Có,Có,Cột chung
+education,Có,Có,Cột chung
+emp.var.rate,Không,Có,Biến vĩ mô / thời gian bổ sung ở additional
+euribor3m,Không,Có,Biến vĩ mô / thời gian bổ sung ở additional
+housing,Có,Có,Cột chung
+job,Có,Có,Cột chung
+loan,Có,Có,Cột chung
+marital,Có,Có,Cột chung
+month,Có,Có,Cột chung
+nr.employed,Không,Có,Biến vĩ mô / thời gian bổ sung ở additional
+pdays,Có,Có,Cột chung
+poutcome,Có,Có,Cột chung
+previous,Có,Có,Cột chung
+y,Có,Có,Cột chung

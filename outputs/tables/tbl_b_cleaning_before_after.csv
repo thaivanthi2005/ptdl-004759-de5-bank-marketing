@@ -1,0 +1,8 @@
+metric,before,after,note
+Số bản ghi (rows),45211,45211,"Giữ nguyên toàn bộ bản ghi (không trùng lặp, cap ngoại lai thay vì xóa)"
+Số cột,17,24,"Thêm row_id, split, unknown_count_row, has_unknown, age_group, balance_group, was_contacted_before"
+Số giá trị 'unknown' (tổng ô),52124,52124,Giữ nguyên dạng category/flag trong v1; xử lý trong get_preprocessor(strategy)
+"Ngoại lai balance (trên train, 1.5*IQR)",3770,0,Capping theo ngưỡng IQR tính trên train (không rò rỉ)
+"Ngoại lai campaign (trên train, 1.5*IQR)",2465,0,Capping theo ngưỡng IQR tính trên train (không rò rỉ)
+"Ngoại lai previous (trên train, 1.5*IQR)",6584,0,Capping theo ngưỡng IQR tính trên train (không rò rỉ)
+Số cột đưa vào mô hình (loại duration),16,15,Loại bỏ hoàn toàn duration để chống rò rỉ thông tin

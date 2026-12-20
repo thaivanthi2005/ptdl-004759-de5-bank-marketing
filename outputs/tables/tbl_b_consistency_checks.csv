@@ -1,0 +1,15 @@
+check,count,note
+age < 18 hoặc age > 100,0,Hợp lệ nếu = 0
+duration < 0,0,Hợp lệ nếu = 0 (nhưng sẽ loại khỏi mô hình)
+duration == 0,3,Cuộc gọi không thành công / nhấc máy rồi tắt
+campaign < 1,0,Hợp lệ nếu = 0
+previous < 0,0,Hợp lệ nếu = 0
+"day ngoài [1, 31]",0,Hợp lệ nếu = 0
+pdays == -1 (chưa liên hệ trước),36954,KHÔNG phải thiếu/ngoại lai — tách cờ was_contacted_before
+balance < 0 (số dư âm),3766,Hợp lệ (thấu chi) — KHÔNG dùng log thường
+balance == 0,3514,Số dư bằng 0 — dùng symlog / signed_log1p
+pdays == -1 nhưng previous > 0,0,Kiểm tra nhất quán nghiệp vụ
+pdays != -1 nhưng previous == 0,0,Kiểm tra nhất quán nghiệp vụ
+pdays == -1 nhưng poutcome != 'unknown',0,Kiểm tra nhất quán nghiệp vụ
+Dòng trùng lặp hoàn toàn (17 cột),0,Kiểm tra trùng lặp
+Giá trị NaN/null thực tế,0,Dữ liệu dùng chuỗi 'unknown' thay vì NaN
