@@ -1,0 +1,25 @@
+LUẬT DECISION TREE
+==================
+
+|--- cat__month_mar <= 0.50
+|   |--- cat__poutcome_success <= 0.50
+|   |   |--- cat__month_jul <= 0.50
+|   |   |   |--- num__pdays <= 2.43
+|   |   |   |   |--- class: 0
+|   |   |   |--- num__pdays >  2.43
+|   |   |   |   |--- class: 0
+|   |   |--- cat__month_jul >  0.50
+|   |   |   |--- cat__poutcome_unknown <= 0.50
+|   |   |   |   |--- class: 1
+|   |   |   |--- cat__poutcome_unknown >  0.50
+|   |   |   |   |--- class: 0
+|   |--- cat__poutcome_success >  0.50
+|   |   |--- cat__housing_yes <= 0.50
+|   |   |   |--- class: 0
+|   |   |--- cat__housing_yes >  0.50
+|   |   |   |--- class: 1
+|--- cat__month_mar >  0.50
+|   |--- num__age <= -0.83
+|   |   |--- class: 0
+|   |--- num__age >  -0.83
+|   |   |--- class: 1
