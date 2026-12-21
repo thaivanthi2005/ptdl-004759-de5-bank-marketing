@@ -1,12 +1,17 @@
-# Q&A vấn đáp — D ([Điền họ tên])
+# Q&A vấn đáp — D (Phạm Minh Tuân)
 
 > Mỗi người soạn ≥5 câu hỏi–đáp về phần mình phụ trách; trả lời được trước buổi thi.
 > Câu hỏi chung của nhóm xem `docs/qa/common.md`.
-
+> Phần việc của D: luật kết hợp, tương quan (lift/χ²/Cramér's V), độ đo, ca kiểm thử. 
 | # | Câu hỏi | Trả lời ngắn gọn | Ghi chú / chỗ code |
 |---|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
+| 1 | Phân biệt support, confidence, lift? | **support** = P(A∧B), luật phổ biến đến đâu. **confidence** = P(B\|A), trong nhóm A bao nhiêu % đăng ký. **lift** = confidence / P(B): nhóm A đăng ký gấp bao nhiêu lần mức chung; lift > 1 là đi cùng yes, = 1 là độc lập, < 1 là đi cùng no. Ví dụ: tỷ lệ yes chung 11,7%, nhóm có confidence 35% thì lift ≈ 3. | `rules.generate_rules`, notebook 03 mục 1 |
+| 2 | Vì sao phải hạ min_support xuống 0,01–0,03 và vì sao nhìn lift chứ không chỉ confidence? | yes chỉ ~11,7% nên itemset chứa y=yes có support nhỏ; support 0,1 sẽ không ra luật nào vế phải yes. Luật → y=no luôn có confidence ~88% nhưng lift ≈ 1 nên vô ích; lift so với mức nền mới cho biết luật có thêm thông tin. | `rules.MIN_SUPPORT_RULES`, `select_rules` |
+| 3 | Vì sao accuracy đánh lừa, bạn dùng độ đo nào? | Luôn đoán "no" đã đúng ~88% nhưng recall của yes = 0. Dùng precision, recall, F1 của lớp yes + PR-AUC + ma trận nhầm lẫn. | `evaluate.compute_metrics`, notebook 06 mục 1 |
+| 4 | Đánh đổi precision/recall trong bài toán gọi điện? | Hạ ngưỡng → gọi nhiều người hơn → recall tăng (ít bỏ sót) nhưng precision giảm (nhiều cuộc gọi lãng phí). Ngưỡng do C chọn bằng CV trên train, không chọn trên test. | `evaluate.threshold_table` (chỉ minh họa) |
+| 5 | Vì sao phải so với "gọi ngẫu nhiên" và "gọi tất cả"? | Cho biết mô hình có giá trị thật hay không: gọi tất cả có recall = 1 nhưng precision = tỷ lệ nền; gọi ngẫu nhiên cùng khối lượng có precision ≈ tỷ lệ nền. Precision lift = precision mô hình / precision ngẫu nhiên (ca KT10 yêu cầu ≥ 2). | `evaluate.baseline_call_all`, `baseline_random` |
+| 6 | Vì sao khai phá luật trên train và kiểm tra lại trên test? | Tránh dùng thông tin của test để tìm luật; tính lại support/confidence/lift trên test cho biết luật có ổn định hay chỉ là trùng hợp (ca KT11). | `rules.evaluate_rules_on` |
+| 7 | Apriori và FP-growth khác nhau thế nào? | Cùng cho ra tập itemset thường xuyên. Apriori sinh ứng viên theo từng mức và cắt tỉa; FP-growth nén dữ liệu vào cây FP, không sinh ứng viên (về lý thuyết có lợi khi có nhiều item/mẫu dài). Nhóm chạy cả hai, kiểm tra cùng kết quả (38 316 itemset ở support 0,01) và so thời gian ở 3 ngưỡng; với dữ liệu này (66 item, max_len=4) khi chạy thử Apriori của mlxtend lại nhanh hơn, nên phải dựa vào số đo chứ không dựa vào lý thuyết. | `rules.mine_itemsets`, `compare_algorithms` |
+| 8 | Vì sao dùng Cramér's V mà không chỉ χ² / p-value? | Mẫu ~36 000 dòng làm p-value gần như luôn < 0,05 dù liên hệ rất yếu. Cramér's V ∈ [0,1] đo *độ mạnh* (có hiệu chỉnh sai lệch), dùng để so sánh các thuộc tính với nhau. | `rules.cramers_v`, `association_with_target` |
+| 9 | Vì sao không dùng `duration` và xử lý `pdays=-1`, `unknown` thế nào trong luật? | duration chỉ biết sau khi gọi xong (rò rỉ). pdays=-1 là "chưa từng liên hệ", thành nhóm riêng `chua_lien_he`. `unknown` không thành item vì chỉ là "không có thông tin" và quá phổ biến. | `rules.build_transactions_df` |
+| 10 | Bảng ca kiểm thử của bạn kiểm tra những gì? | 11 ca tự động: hàm độ đo đúng (ví dụ tính tay), chia tập phân tầng, không giao train/test, không có duration, preprocessor chưa fit, dự đoán đúng hợp đồng, nhất quán ngưỡng, recall ≥ 0,5, precision ≥ 2× ngẫu nhiên, luật top lift > 1 trên test. Ngưỡng đặt trước, không chỉnh sau khi thấy kết quả. | `evaluate.run_test_cases` |
