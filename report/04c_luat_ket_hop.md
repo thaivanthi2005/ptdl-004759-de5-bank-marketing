@@ -32,13 +32,13 @@ Nhóm dùng thư viện `mlxtend` với hai thuật toán **FP-growth** (dùng c
 
 | min_support | Số itemset (Apriori) | Số itemset (FP-growth) | Thời gian Apriori (giây) | Thời gian FP-growth (giây) |
 |---|---|---|---|---|
-| 0,03 | 13 241 | 13 241 | [ĐIỀN] | [ĐIỀN] |
-| 0,02 | 20 236 | 20 236 | [ĐIỀN] | [ĐIỀN] |
-| 0,01 | 38 316 | 38 316 | [ĐIỀN] | [ĐIỀN] |
+| 0,03 | 13 241 | 13 241 | 0,778 | 1,564 |
+| 0,02 | 20 236 | 20 236 | 0,995 | 2,143 |
+| 0,01 | 38 316 | 38 316 | 1,475 | 3,488 |
 
-Ở `min_support = 0,01`, 38 316 itemset gồm 65 itemset 1 phần tử, 1 197 itemset 2 phần tử, 8 342 itemset 3 phần tử và 28 712 itemset 4 phần tử (`tbl_d_so_itemset_theo_do_dai.csv`). Thời gian chạy phụ thuộc máy; điền số đo trên máy nhóm vào các ô [ĐIỀN].
+Ở `min_support = 0,01`, 38 316 itemset gồm 65 itemset 1 phần tử, 1 197 itemset 2 phần tử, 8 342 itemset 3 phần tử và 28 712 itemset 4 phần tử (`tbl_d_so_itemset_theo_do_dai.csv`). Thời gian chạy đo trên máy của nhóm (tập huấn luyện 36 168 dòng, một lần chạy); giữa các lần chạy có dao động nhỏ.
 
-**Hình 4.x** (`fig_d_01_thoi_gian_apriori_fpgrowth.png`). *Nhận xét:* Hai thuật toán cho **cùng tập itemset** ở cả ba ngưỡng (đã kiểm tra trong notebook); số itemset tăng gần 3 lần (13 241 → 38 316) khi hạ support từ 0,03 xuống 0,01. 11,70% Apriori ở support 0,01 được chạy với `low_memory=True` vì chế độ mặc định có thể đòi hơn 4 GB RAM.
+**Hình 4.x** (`fig_d_01_thoi_gian_apriori_fpgrowth.png`). *Nhận xét:* Hai thuật toán cho **cùng tập itemset** ở cả ba ngưỡng (đã kiểm tra trong notebook); số itemset tăng gần 3 lần (13 241 → 38 316) khi hạ support từ 0,03 xuống 0,01. Về thời gian, Apriori nhanh hơn FP-growth ở cả ba ngưỡng: khoảng 2,0 lần ở support 0,03 (0,778 s so với 1,564 s), 2,2 lần ở 0,02 (0,995 s so với 2,143 s) và 2,4 lần ở 0,01 (1,475 s so với 3,488 s); chênh lệch tăng nhẹ khi hạ support. Kết quả này không trái với lý thuyết: dữ liệu chỉ có khoảng 66 item và `max_len = 4`, nên cài đặt Apriori của `mlxtend` (dùng phép toán mảng của NumPy) chạy nhanh hơn việc dựng và duyệt cây FP bằng Python thuần; ưu thế của FP-growth, vốn không phải sinh tập ứng viên, thường rõ hơn khi số item hoặc độ dài mẫu lớn hơn nhiều. Apriori được chạy với `low_memory=True` vì ở support 0,01 chế độ mặc định có thể đòi hơn 4 GB RAM.
 
 ## 4.3.3 Luật kết hợp có vế phải y=yes
 
