@@ -1,0 +1,6 @@
+﻿mo_hinh,n_goi,ty_le_goi,precision,recall,f1,pr_auc,precision_lift
+random_forest,1332,0.1473,0.4377,0.551,0.4879,0.456,3.741
+logistic,938,0.1037,0.4829,0.4282,0.4539,0.411,4.1278
+decision_tree,2442,0.27,0.2486,0.5737,0.3469,0.2986,2.1246
+goi_tat_ca,9043,1.0,0.117,1.0,0.2095,,1.0
+goi_ngau_nhien_cung_khoi_luong,1332,0.1473,0.1171,0.1474,0.1305,,1.0008

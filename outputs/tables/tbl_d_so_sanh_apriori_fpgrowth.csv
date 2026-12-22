@@ -1,0 +1,7 @@
+﻿min_support,thuat_toan,so_itemset,thoi_gian_giay
+0.03,apriori,13241,0.885
+0.03,fpgrowth,13241,1.582
+0.02,apriori,20236,1.136
+0.02,fpgrowth,20236,2.141
+0.01,apriori,38316,1.641
+0.01,fpgrowth,38316,3.643
