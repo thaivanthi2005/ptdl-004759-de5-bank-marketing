@@ -1,0 +1,25 @@
+﻿column,origin,data_type,description,domain_or_unit,stats_summary,missing_nan,unknown_count,unknown_pct,role
+age,Gốc (bank-full.csv),Định lượng (int64),Độ tuổi khách hàng,Năm (18–95),"min=18, median=39.0, max=95",0,0,0.0,Đầu vào
+job,Gốc (bank-full.csv),Định tính (object),Nghề nghiệp của khách hàng,12 nhóm (có 'unknown'),"12 nhóm; top: blue-collar, management, technician",0,288,0.64,Đầu vào
+marital,Gốc (bank-full.csv),Định tính (object),Tình trạng hôn nhân,"married, single, divorced","3 nhóm; top: married, single, divorced",0,0,0.0,Đầu vào
+education,Gốc (bank-full.csv),Thứ bậc / Định tính,Trình độ học vấn,"primary, secondary, tertiary, unknown","4 nhóm; top: secondary, tertiary, primary",0,1857,4.11,Đầu vào
+default,Gốc (bank-full.csv),Nhị phân (object),Có nợ tín dụng quá hạn không,"yes, no","2 nhóm; top: no, yes",0,0,0.0,Đầu vào
+balance,Gốc (bank-full.csv),Định lượng (int64),Số dư trung bình hằng năm trong tài khoản,EUR (có thể âm hoặc 0),"min=-8019, median=448.0, max=102127",0,0,0.0,Đầu vào
+housing,Gốc (bank-full.csv),Nhị phân (object),Có vay mua nhà không,"yes, no","2 nhóm; top: yes, no",0,0,0.0,Đầu vào
+loan,Gốc (bank-full.csv),Nhị phân (object),Có vay tiêu dùng cá nhân không,"yes, no","2 nhóm; top: no, yes",0,0,0.0,Đầu vào
+contact,Gốc (bank-full.csv),Định tính (object),Kênh liên hệ trong chiến dịch,"cellular, telephone, unknown","3 nhóm; top: cellular, unknown, telephone",0,13020,28.8,Đầu vào
+day,Gốc (bank-full.csv),Định lượng (int64),Ngày liên hệ cuối trong tháng,1–31,"min=1, median=16.0, max=31",0,0,0.0,Đầu vào
+month,Gốc (bank-full.csv),Thứ bậc / Định tính,Tháng liên hệ cuối trong năm,jan–dec,"12 nhóm; top: may, jul, aug",0,0,0.0,Đầu vào
+duration,Gốc (bank-full.csv),Định lượng (int64),Thời lượng cuộc gọi cuối (chỉ biết sau khi gọi),Giây (>=0),"min=0, median=180.0, max=4918",0,0,0.0,LOẠI BỎ khỏi mô hình (rò rỉ)
+campaign,Gốc (bank-full.csv),Định lượng (int64),Số lần liên hệ trong chiến dịch hiện tại,Lần (>=1),"min=1, median=2.0, max=63",0,0,0.0,Đầu vào
+pdays,Gốc (bank-full.csv),Định lượng (int64),Số ngày từ lần liên hệ ở chiến dịch trước (-1: chưa từng),Ngày (-1 hoặc >=1),"min=-1, median=-1.0, max=871",0,0,0.0,Đầu vào (lưu ý -1)
+previous,Gốc (bank-full.csv),Định lượng (int64),Số lần liên hệ trước chiến dịch này,Lần (>=0),"min=0, median=0.0, max=275",0,0,0.0,Đầu vào
+poutcome,Gốc (bank-full.csv),Định tính (object),Kết quả chiến dịch tiếp thị trước đó,"success, failure, other, unknown","4 nhóm; top: unknown, failure, other",0,36959,81.75,Đầu vào
+y,Gốc (bank-full.csv),Nhị phân (object→int),Khách hàng có đăng ký tiền gửi kỳ hạn không,"0 (no), 1 (yes)","2 nhóm; top: no, yes",0,0,0.0,Nhãn mục tiêu (Target)
+row_id,Phát sinh (v1),Định danh (int64),Chỉ số dòng gốc 0-based trong bank-full.csv,0–45210,"min=0, max=45210",0,0,0.0,Định danh (Contract)
+split,Phát sinh (v1),Định tính (str),Nhãn chia tập phân tầng cố định (seed=42),"train (80%), test (20%)","2 nhóm: train, test",0,0,0.0,Phân chia tập (Contract)
+unknown_count_row,Phát sinh (v1),Định lượng (int64),Số lượng giá trị 'unknown' trên mỗi dòng,0–4,"min=0, max=4",0,0,0.0,Cờ chất lượng dữ liệu
+has_unknown,Phát sinh (v1),Nhị phân (int64),Cờ đánh dấu dòng có ít nhất một 'unknown',"0, 1","min=0, max=1",0,0,0.0,Cờ chất lượng dữ liệu
+age_group,Phát sinh (v1),Thứ bậc (str),Nhóm độ tuổi rời rạc theo ngưỡng cố định,"18-29, 30-39, 40-49, 50-59, 60+","5 nhóm: 30-39, 40-49, 50-59, 18-29, 60+",0,0,0.0,Phân tích / Luật / EDA
+balance_group,Phát sinh (v1),Thứ bậc (str),Nhóm số dư rời rạc theo ngưỡng cố định,"<=0, 1-500, 501-2000, 2001-5000, >5000","5 nhóm: 1-500, 501-2000, <=0, 2001-5000, >5000",0,0,0.0,Phân tích / Luật / EDA
+was_contacted_before,Phát sinh (v1),Nhị phân (int64),Cờ đã từng liên hệ ở chiến dịch trước (pdays != -1),"0, 1","min=0, max=1",0,0,0.0,Đặc trưng dẫn xuất

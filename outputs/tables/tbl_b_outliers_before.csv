@@ -1,0 +1,4 @@
+column,Q1,Q3,IQR,lower_bound,upper_bound,n_below,n_above,n_outliers,outlier_pct,min,max
+balance,72.0,1428.0,1356.0,-1962.0,3462.0,17,4712,4729,10.46,-8019.0,102127.0
+campaign,1.0,3.0,2.0,-2.0,6.0,0,3064,3064,6.78,1.0,63.0
+previous,0.0,0.0,0.0,0.0,0.0,0,8257,8257,18.26,0.0,275.0

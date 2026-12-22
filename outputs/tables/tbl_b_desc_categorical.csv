@@ -1,0 +1,11 @@
+column,nunique,mode,mode_count,mode_pct,unknown_count,unknown_pct
+job,12,blue-collar,9732,21.53,288,0.64
+marital,3,married,27214,60.19,0,0.0
+education,4,secondary,23202,51.32,1857,4.11
+default,2,no,44396,98.2,0,0.0
+housing,2,yes,25130,55.58,0,0.0
+loan,2,no,37967,83.98,0,0.0
+contact,3,cellular,29285,64.77,13020,28.8
+month,12,may,13766,30.45,0,0.0
+poutcome,4,unknown,36959,81.75,36959,81.75
+y,2,no,39922,88.3,0,0.0

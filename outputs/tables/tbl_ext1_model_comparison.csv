@@ -1,0 +1,7 @@
+dataset,model,n_rows,n_input_features_no_duration,cv_pr_auc,cv_f1,test_pr_auc,test_f1,test_precision,test_recall,test_roc_auc
+bank-full.csv,LogisticRegression,45211,15,0.3985,0.3726,0.4093,0.3732,0.2662,0.6238,0.7722
+bank-full.csv,DecisionTree,45211,15,0.2937,0.3482,0.2996,0.3446,0.2459,0.5756,0.7226
+bank-full.csv,RandomForest,45211,15,0.43,0.4302,0.4396,0.4341,0.3359,0.6134,0.7979
+bank-additional-full.csv,LogisticRegression,41188,19,0.4438,0.4479,0.46,0.4689,0.3679,0.6466,0.8009
+bank-additional-full.csv,DecisionTree,41188,19,0.395,0.4407,0.4112,0.4759,0.3872,0.6175,0.7844
+bank-additional-full.csv,RandomForest,41188,19,0.4641,0.4741,0.4877,0.5002,0.4118,0.6369,0.8135

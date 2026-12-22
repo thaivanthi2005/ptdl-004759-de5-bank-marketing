@@ -1,0 +1,5 @@
+column,unknown_count,total_rows,unknown_pct
+poutcome,36959,45211,81.75
+contact,13020,45211,28.8
+education,1857,45211,4.11
+job,288,45211,0.64

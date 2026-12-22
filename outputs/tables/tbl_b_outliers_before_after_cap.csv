@@ -1,0 +1,4 @@
+column,train_rows,lower_bound,upper_bound,outliers_before_cap,outliers_before_pct,outliers_after_cap,mean_before,mean_after,std_before,std_after,max_before,max_after
+balance,36168,-1960.38,3464.62,3770,10.42,0,1365.49,935.56,3068.54,1176.64,102127.0,3464.62
+campaign,36168,-2.0,6.0,2465,6.82,0,2.76,2.39,3.1,1.6,63.0,6.0
+previous,36168,0.0,0.0,6584,18.2,0,0.58,0.0,2.41,0.0,275.0,0.0

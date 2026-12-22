@@ -1,0 +1,4 @@
+config,n_features,pr_auc_mean,f1_mean,roc_auc_mean
+Không PCA (full features),50,0.4028,0.3714,0.767
+"PCA (90% var, k=17)",17,0.2778,0.315,0.7272
+"PCA (95% var, k=24)",24,0.2942,0.3331,0.7407
