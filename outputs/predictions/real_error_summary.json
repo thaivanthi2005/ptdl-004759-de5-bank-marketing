@@ -1,0 +1,16 @@
+{
+    "total_samples": 9043,
+    "correct": 7819,
+    "false_positive": 749,
+    "false_negative": 475,
+    "TN": 7236,
+    "FP": 749,
+    "FN": 475,
+    "TP": 583,
+    "selected_threshold": 0.19999999999999996,
+    "accuracy": 0.8646466880460024,
+    "precision": 0.4376876876876877,
+    "recall": 0.5510396975425331,
+    "f1": 0.48786610878661085,
+    "average_precision": 0.4560439356555147
+}
