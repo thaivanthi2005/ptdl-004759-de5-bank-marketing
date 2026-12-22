@@ -1,0 +1,67 @@
+{
+    "selected_strategy": "keep_unknown",
+    "selected_model": "random_forest",
+    "selected_threshold": 0.19999999999999996,
+    "selected_cv_average_precision": 0.4458570259957454,
+    "selected_oof_f1": 0.48514541853434795,
+    "experiments": {
+        "keep_unknown_logistic": {
+            "best_params": {
+                "classifier__C": 0.1,
+                "classifier__class_weight": null
+            },
+            "cv_average_precision": 0.4044282731901969,
+            "threshold": 0.20999999999999996,
+            "oof_f1": 0.4425087108013937
+        },
+        "keep_unknown_decision_tree": {
+            "best_params": {
+                "classifier__class_weight": "balanced",
+                "classifier__max_depth": 4,
+                "classifier__min_samples_leaf": 20
+            },
+            "cv_average_precision": 0.29285476615386824,
+            "threshold": 0.5899999999999997,
+            "oof_f1": 0.3491398004915426
+        },
+        "keep_unknown_random_forest": {
+            "best_params": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 20,
+                "classifier__min_samples_leaf": 2
+            },
+            "cv_average_precision": 0.4458570259957454,
+            "threshold": 0.19999999999999996,
+            "oof_f1": 0.48514541853434795
+        },
+        "mode_train_logistic": {
+            "best_params": {
+                "classifier__C": 10.0,
+                "classifier__class_weight": null
+            },
+            "cv_average_precision": 0.38895542525285826,
+            "threshold": 0.17999999999999997,
+            "oof_f1": 0.4218859138533178
+        },
+        "mode_train_decision_tree": {
+            "best_params": {
+                "classifier__class_weight": "balanced",
+                "classifier__max_depth": 4,
+                "classifier__min_samples_leaf": 20
+            },
+            "cv_average_precision": 0.2933213729066593,
+            "threshold": 0.6399999999999997,
+            "oof_f1": 0.3587546415309911
+        },
+        "mode_train_random_forest": {
+            "best_params": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 20,
+                "classifier__min_samples_leaf": 5
+            },
+            "cv_average_precision": 0.4323744593686342,
+            "threshold": 0.18999999999999995,
+            "oof_f1": 0.46998722860791825
+        }
+    }
+}
