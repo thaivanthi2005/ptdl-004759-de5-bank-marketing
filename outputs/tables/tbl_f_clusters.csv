@@ -1,4 +1,4 @@
 ﻿cluster,n,share_pct,age_mean,age_median,balance_mean,balance_median,balance_negative_pct,top_job,top_job_pct,top_marital,top_marital_pct,top_education,top_education_pct,housing_yes_pct,loan_yes_pct,default_yes_pct,y_yes,y_rate_pct
-0,173,57.67,34.3,34.0,865.7,290.0,6.94,management,26.59,single,50.29,secondary,56.07,63.58,14.45,2.31,22,12.72
-1,122,40.67,51.4,51.0,1225.2,345.5,9.02,blue-collar,26.23,married,80.33,secondary,40.98,45.08,13.93,2.46,13,10.66
-2,5,1.67,51.0,56.0,18905.8,17413.0,0.0,management,40.0,married,80.0,tertiary,80.0,40.0,40.0,0.0,0,0.0
+0,26721,59.1,33.8,34.0,871.2,370.0,9.3,blue-collar,22.14,married,48.82,secondary,55.47,64.84,16.13,1.94,3091,11.57
+1,1286,2.84,43.1,42.0,14166.2,11304.0,0.0,management,33.83,married,65.86,tertiary,47.05,44.25,5.29,0.08,192,14.93
+2,17204,38.05,51.8,51.0,1167.9,521.0,7.45,blue-collar,21.18,married,77.44,secondary,45.96,42.05,16.65,1.72,2006,11.66

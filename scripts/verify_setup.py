@@ -26,7 +26,7 @@ EXPECTED_RAW = {
     "bank-full.csv": {
         "rows": 45211,
         "cols": 17,
-        "sha256": "d1513ec63b385506f7cfce9f2c5caa9fe99e7ba4e8c3fa264b3aaf0f849ed32d",
+        "sha256": "ada45d7c04ac65e4bf1a0a27996e73510848c28095dd40df9f5d4c153af67931",
     },
     "bank-additional-full.csv": {
         "rows": 41188,

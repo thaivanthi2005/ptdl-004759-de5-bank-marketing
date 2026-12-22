@@ -83,7 +83,8 @@ def figure_path(block: str, nn: Union[int, str], desc: str, ext: str = "png") ->
     """Trả về đường dẫn chuẩn: outputs/figures/fig_<block>_<nn>_<desc>.png."""
     nn_str = f"{int(nn):02d}" if isinstance(nn, int) or str(nn).isdigit() else str(nn)
     safe_block = str(block).lower().strip()
-    safe_desc = str(desc).lower().strip().replace(" ", "_")
+    import re
+    safe_desc = re.sub(r"[^a-z0-9]+", "_", str(desc).lower()).strip("_")
     filename = f"fig_{safe_block}_{nn_str}_{safe_desc}.{ext}"
     out = Path(config.FIGURES_DIR) / filename
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -93,7 +94,8 @@ def figure_path(block: str, nn: Union[int, str], desc: str, ext: str = "png") ->
 def table_path(block: str, desc: str, ext: str = "csv") -> Path:
     """Trả về đường dẫn chuẩn: outputs/tables/tbl_<block>_<desc>.csv."""
     safe_block = str(block).lower().strip()
-    safe_desc = str(desc).lower().strip().replace(" ", "_")
+    import re
+    safe_desc = re.sub(r"[^a-z0-9]+", "_", str(desc).lower()).strip("_")
     filename = f"tbl_{safe_block}_{safe_desc}.{ext}"
     out = Path(config.TABLES_DIR) / filename
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -103,11 +105,13 @@ def table_path(block: str, desc: str, ext: str = "csv") -> Path:
 def save_figure(fig: plt.Figure, path: Union[str, Path], dpi: int = 180, close: bool = True) -> Path:
     """Lưu Figure ra file PNG chất lượng cao và tự tạo thư mục cha nếu chưa có."""
     out = Path(path)
+    if not out.is_absolute() and out.parent == Path("."):
+        out = Path(config.FIGURES_DIR) / out
     out.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out, dpi=dpi, bbox_inches="tight", facecolor="white")
     if close:
         plt.close(fig)
-    return out
+    return out.resolve()
 
 
 def annotate_bars(ax: plt.Axes, fmt: str = "{:.1f}%", fontsize: float = 8.5, padding: float = 3.0) -> None:
