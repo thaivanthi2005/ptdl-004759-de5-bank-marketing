@@ -1,0 +1,7 @@
+strategy,model,cv_average_precision,best_params
+keep_unknown,logistic,0.24222378126269337,"{""classifier__C"": 1.0, ""classifier__class_weight"": ""balanced""}"
+keep_unknown,decision_tree,0.19644717655755478,"{""classifier__class_weight"": null, ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 10}"
+keep_unknown,random_forest,0.28757990728916505,"{""classifier__class_weight"": null, ""classifier__max_depth"": null, ""classifier__min_samples_leaf"": 2}"
+mode_train,logistic,0.25138940054835124,"{""classifier__C"": 10.0, ""classifier__class_weight"": ""balanced""}"
+mode_train,decision_tree,0.21935827449638703,"{""classifier__class_weight"": null, ""classifier__max_depth"": 4, ""classifier__min_samples_leaf"": 20}"
+mode_train,random_forest,0.27599186721628477,"{""classifier__class_weight"": null, ""classifier__max_depth"": 10, ""classifier__min_samples_leaf"": 2}"

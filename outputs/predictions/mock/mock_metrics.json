@@ -1,0 +1,90 @@
+{
+    "data_source": "data/sample/mock_bank_clean.csv",
+    "data_status": "MOCK_ONLY_NOT_FOR_FINAL_REPORT",
+    "train_rows": 240,
+    "test_rows": 60,
+    "features": [
+        "age",
+        "job",
+        "marital",
+        "education",
+        "default",
+        "balance",
+        "housing",
+        "loan",
+        "contact",
+        "day",
+        "month",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome",
+        "age_group",
+        "balance_group"
+    ],
+    "selected_strategy": "keep_unknown",
+    "selected_model": "random_forest",
+    "selected_threshold": 0.21999999999999995,
+    "selected_cv_average_precision": 0.28757990728916505,
+    "selected_oof_f1": 0.2857142857142857,
+    "experiments": {
+        "keep_unknown_logistic": {
+            "best_params": {
+                "classifier__C": 1.0,
+                "classifier__class_weight": "balanced"
+            },
+            "cv_average_precision": 0.24222378126269337,
+            "threshold": 0.19999999999999996,
+            "oof_f1": 0.2484472049689441
+        },
+        "keep_unknown_decision_tree": {
+            "best_params": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 4,
+                "classifier__min_samples_leaf": 10
+            },
+            "cv_average_precision": 0.19644717655755478,
+            "threshold": 0.16999999999999998,
+            "oof_f1": 0.23157894736842105
+        },
+        "keep_unknown_random_forest": {
+            "best_params": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": null,
+                "classifier__min_samples_leaf": 2
+            },
+            "cv_average_precision": 0.28757990728916505,
+            "threshold": 0.21999999999999995,
+            "oof_f1": 0.2857142857142857
+        },
+        "mode_train_logistic": {
+            "best_params": {
+                "classifier__C": 10.0,
+                "classifier__class_weight": "balanced"
+            },
+            "cv_average_precision": 0.25138940054835124,
+            "threshold": 0.13999999999999999,
+            "oof_f1": 0.22972972972972974
+        },
+        "mode_train_decision_tree": {
+            "best_params": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 4,
+                "classifier__min_samples_leaf": 20
+            },
+            "cv_average_precision": 0.21935827449638703,
+            "threshold": 0.14999999999999997,
+            "oof_f1": 0.32075471698113206
+        },
+        "mode_train_random_forest": {
+            "best_params": {
+                "classifier__class_weight": null,
+                "classifier__max_depth": 10,
+                "classifier__min_samples_leaf": 2
+            },
+            "cv_average_precision": 0.27599186721628477,
+            "threshold": 0.11,
+            "oof_f1": 0.2706766917293233
+        }
+    }
+}

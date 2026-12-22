@@ -1,0 +1,7 @@
+row_id,age,job,marital,education,default,balance,housing,loan,contact,day,month,duration,campaign,pdays,previous,poutcome,y,split,age_group,balance_group,y_true,y_pred,y_proba,error_type
+7659,38,admin.,divorced,secondary,no,19,yes,no,unknown,30,may,604,2,-1,0,unknown,1,test,30-39,0-999,1,0,0.046242774566473986,FN
+14784,34,blue-collar,single,secondary,no,855,yes,no,cellular,16,jul,578,1,-1,0,unknown,1,test,30-39,0-999,1,0,0.1794871794871795,FN
+31016,61,retired,married,tertiary,no,1257,no,no,cellular,10,feb,503,1,-1,0,unknown,1,test,>=60,1000-4999,1,0,0.046242774566473986,FN
+34148,58,management,married,tertiary,no,4152,yes,no,cellular,30,apr,750,2,164,4,other,1,test,50-59,1000-4999,1,0,0.046242774566473986,FN
+43897,31,management,single,tertiary,no,147,no,no,cellular,9,jun,163,2,92,3,success,1,test,30-39,0-999,1,0,0.3333333333333333,FN
+45072,54,management,divorced,tertiary,no,5475,no,no,cellular,21,oct,1032,1,91,4,success,1,test,50-59,>=5000,1,0,0.3333333333333333,FN
