@@ -22,7 +22,7 @@ Ba quyết định thiết kế cần nêu rõ khi bảo vệ:
 2. **`pdays = −1` là "chưa từng liên hệ trước đó"**, không phải giá trị thiếu; vì vậy được tạo thành nhóm riêng `chua_lien_he` thay vì rời rạc hóa như số.
 3. **`unknown` không trở thành item**: các item như `poutcome=unknown` hay `contact=unknown` chỉ nghĩa là "không có thông tin", xuất hiện rất nhiều và làm luật nhiễu. Đây là cách xử lý `unknown` dành riêng cho khối luật (hai cách xử lý `unknown` cho mô hình phân lớp do thành viên B so sánh ở mục 4.1).
 
-Luật được khai phá trên **tập huấn luyện** (cột `split = train`, [ĐIỀN: số dòng train]) để tránh dùng thông tin của tập kiểm tra; tập kiểm tra chỉ dùng ở mục 4.3.3 để kiểm tra độ ổn định của luật.
+Luật được khai phá trên **tập huấn luyện** (cột `split = train`, 36 168 dòng, tỷ lệ yes 11,70%; tập kiểm tra 9 043 dòng, cũng 11,70%) để tránh dùng thông tin của tập kiểm tra; tập kiểm tra chỉ dùng ở mục 4.3.3 để kiểm tra độ ổn định của luật.
 
 ## 4.3.2 Tập mục thường xuyên
 
@@ -38,7 +38,7 @@ Nhóm dùng thư viện `mlxtend` với hai thuật toán **FP-growth** (dùng c
 
 Ở `min_support = 0,01`, 38 316 itemset gồm 65 itemset 1 phần tử, 1 197 itemset 2 phần tử, 8 342 itemset 3 phần tử và 28 712 itemset 4 phần tử (`tbl_d_so_itemset_theo_do_dai.csv`). Thời gian chạy phụ thuộc máy; điền số đo trên máy nhóm vào các ô [ĐIỀN].
 
-**Hình 4.x** (`fig_d_01_thoi_gian_apriori_fpgrowth.png`). *Nhận xét:* Hai thuật toán cho **cùng tập itemset** ở cả ba ngưỡng (đã kiểm tra trong notebook); số itemset tăng gần 3 lần (13 241 → 38 316) khi hạ support từ 0,03 xuống 0,01. [ĐIỀN: thuật toán nào nhanh hơn trên máy nhóm. Khi chạy thử, Apriori của `mlxtend` nhanh hơn FP-growth khoảng 2 lần; giả thuyết giải thích: dữ liệu chỉ có ~66 item và `max_len = 4`, cài đặt Apriori dùng phép toán mảng còn cây FP dựng bằng Python thuần — cần đối chiếu số đo của nhóm trước khi kết luận.] Apriori ở support 0,01 được chạy với `low_memory=True` vì chế độ mặc định có thể đòi hơn 4 GB RAM.
+**Hình 4.x** (`fig_d_01_thoi_gian_apriori_fpgrowth.png`). *Nhận xét:* Hai thuật toán cho **cùng tập itemset** ở cả ba ngưỡng (đã kiểm tra trong notebook); số itemset tăng gần 3 lần (13 241 → 38 316) khi hạ support từ 0,03 xuống 0,01. 11,70% Apriori ở support 0,01 được chạy với `low_memory=True` vì chế độ mặc định có thể đòi hơn 4 GB RAM.
 
 ## 4.3.3 Luật kết hợp có vế phải y=yes
 
@@ -46,7 +46,7 @@ Từ các itemset, sinh luật có lift ≥ 1, giữ luật có **vế phải đ
 
 - **support** = P(A ∧ B): tỷ lệ khách thuộc nhóm A **và** đăng ký, trên toàn bộ khách;
 - **confidence** = P(B | A): trong nhóm A, tỷ lệ đăng ký;
-- **lift** = confidence / P(B): nhóm A đăng ký gấp bao nhiêu lần mức chung ([ĐIỀN: tỷ lệ yes nền trên train]).
+- **lift** = confidence / P(B): nhóm A đăng ký gấp bao nhiêu lần mức chung (11,70%).
 
 Trên tập huấn luyện có 286 550 luật với lift ≥ 1; trong đó 643 luật có vế phải `y=yes`, vế trái ≤ 3 item, lift > 1; còn **141 luật** sau khi loại luật thừa (`tbl_d_luat_yes_day_du.csv`).
 
@@ -87,8 +87,8 @@ Top 10 theo lift bị chi phối bởi một chủ đề (lịch sử liên hệ
 
 Nhận xét chung: `housing=no` (không vay mua nhà) xuất hiện trong phần lớn luật; riêng `housing=no` → `y=yes` có confidence 16,73%, lift 1,43, support 7,40% (tỷ lệ khách vừa không vay nhà vừa đăng ký) — tức là yếu tố nền làm "khuếch đại" các yếu tố khác.
 
-**Hình 4.x** (`fig_d_02_scatter_support_confidence_yes.png`). *Nhận xét:* [ĐIỀN sau khi xem hình: các luật có support cao (≥ 3%) thường có confidence/lift thấp hơn; luật có lift cao nhất lại có support nhỏ (1–2%) — đánh đổi giữa "phổ biến" và "đặc trưng"].
-**Hình 4.x** (`fig_d_03_top_luat_theo_lift.png`). *Nhận xét:* [ĐIỀN].
+**Hình 4.x** (`fig_d_02_scatter_support_confidence_yes.png`). *Nhận xét:* Các luật có support cao (từ 6% trở lên) đều có confidence thấp (khoảng 12–22%) và lift gần 1; ngược lại hai luật có lift cao nhất (khoảng 5,5–6) có confidence 65–70% nhưng support chỉ khoảng 1,6–2,2%. Đây là đánh đổi giữa luật "phổ biến" và luật "đặc trưng".
+**Hình 4.x** (`fig_d_03_top_luat_theo_lift.png`). *Nhận xét:* Luật có lift cao nhất đều chứa poutcome=success; các luật còn lại xoay quanh housing=no kết hợp với lịch sử liên hệ trước (previous_group, pdays_group), nên top 10 chủ yếu mô tả cùng một chủ đề..
 
 **Đối chiếu với luật y=no** (`tbl_d_luat_no_top10.csv`). Vì `no` chiếm ~88% nên luật `→ y=no` có confidence rất cao (92–94%) nhưng lift tối đa về lý thuyết chỉ ≈ 1/0,883 ≈ 1,13; thực tế lift lớn nhất là **1,07** (so với **5,98** của luật `y=yes`). Các nhóm ít đăng ký nhất: gọi từ 6 lần trở lên trong một chiến dịch (`campaign_group=≥6`, confidence no 94,14%), khách có nợ quá hạn (`default=yes`, 94,13%), và khách liên hệ vào tháng 5 (`month=may`, 93,32%, support lớn nhất 28,54%). Điều này cho thấy các luật `→ y=no` ít giá trị phân biệt, còn luật `→ y=yes` mới giúp chọn khách để gọi.
 
@@ -133,7 +133,7 @@ Với từng thuộc tính phân loại nhóm tính: (i) **lift theo giá trị*
 | age 60+ (1 447) | 33,7% | 2,88 | housing=yes (20 182) | 7,7% | 0,66 |
 | job=student (758) | 28,9% | 2,47 | job=housemaid (1 013) | 8,4% | 0,72 |
 
-**Hình 4.x** (`fig_d_04_cramers_v_thuoc_tinh_voi_y.png`). *Nhận xét:* Thuộc tính liên hệ mạnh nhất với nhãn là kết quả chiến dịch trước (`poutcome`), sau đó là tháng liên hệ (V = 0,257), khoảng cách ngày từ lần liên hệ trước (`pdays_group`), số lần liên hệ trước (`previous_group`) và tuổi. Thuộc tính gần như không liên quan: `contact` (V = 0,004; p = 0,247), `day_group`, `default`. [ĐIỀN: kiểm tra lại với hình thật rồi viết thêm lý do nghiệp vụ.]
+**Hình 4.x** (`fig_d_04_cramers_v_thuoc_tinh_voi_y.png`). *Nhận xét:* Thuộc tính liên hệ mạnh nhất với nhãn là kết quả chiến dịch trước (`poutcome`), sau đó là tháng liên hệ (V = 0,257), khoảng cách ngày từ lần liên hệ trước (`pdays_group`), số lần liên hệ trước (`previous_group`) và tuổi. Thuộc tính gần như không liên quan: `contact` (V = 0,004; p = 0,247), `day_group`, `default`. Kết quả chiến dịch trước và tháng liên hệ liên quan mạnh nhất vì chiến dịch được thực hiện theo từng đợt và khách đã từng đăng ký có xu hướng đăng ký lại. Kênh liên hệ (contact) hầu như không phân biệt được khách đăng ký, nên không nên dùng riêng nó để chọn khách.
 
 Ma trận tương quan giữa các biến số do thành viên B trình bày ở mục 4.2.
 
