@@ -1,0 +1,11 @@
+﻿luat,support_train,confidence_train,lift_train,n_ve_trai,support_test,confidence_test,lift_test
+housing=no & poutcome=success -> y=yes,0.0161,0.6995,5.98,208,0.0163,0.7067,6.0406
+poutcome=success -> y=yes,0.0215,0.6465,5.526,306,0.022,0.6503,5.5585
+housing=no & loan=no & previous_group=>=3 -> y=yes,0.0116,0.4393,3.756,253,0.0127,0.4545,3.8851
+housing=no & loan=no & pdays_group=>180 -> y=yes,0.012,0.4313,3.687,257,0.0136,0.4786,4.0907
+housing=no & previous_group=>=3 -> y=yes,0.0121,0.4109,3.513,281,0.0133,0.427,3.6501
+housing=no & loan=no & pdays_group=91-180 -> y=yes,0.0103,0.4108,3.512,242,0.0109,0.4091,3.4966
+housing=no & pdays_group=>180 -> y=yes,0.0124,0.4056,3.467,288,0.0143,0.4479,3.8285
+housing=no & previous_group=1-2 -> y=yes,0.0154,0.3925,3.355,354,0.0156,0.3983,3.4044
+housing=no & pdays_group=91-180 -> y=yes,0.0108,0.3894,3.329,267,0.0113,0.382,3.2652
+age_group=60+ -> y=yes,0.0135,0.3372,2.883,337,0.0124,0.3323,2.8406
