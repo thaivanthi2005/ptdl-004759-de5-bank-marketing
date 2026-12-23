@@ -2,8 +2,8 @@
 KT01,Hàm compute_metrics tính đúng precision/recall/F1,"Ví dụ 10 khách tính tay (TP=3, FP=2, FN=1, TN=4)","precision=0,600; recall=0,750; F1=0,6667","[PASS] TP=3, FP=2, FN=1, TN=4, precision=0.600, recall=0.750, F1=0.6667",,PASS
 KT02,Chia tập phân tầng giữ nguyên tỷ lệ yes,"bank_clean_v1: cột split, y",Chênh lệch tỷ lệ yes train/test < 0.5 điểm %,"[PASS] train=11.70%, test=11.70%, chênh=0.001 điểm %",,PASS
 KT03,"Train và test không giao nhau, row_id duy nhất","bank_clean_v1: row_id, split","Giao(train, test) = rỗng; row_id không trùng",[PASS] |train∩test|=0; row_id duy nhất=True,,PASS
-KT04,duration không nằm trong đặc trưng của model/luật/preprocessor,"Kiểm tra: config.DROP_FOR_MODEL, rules.RULE_FEATURES, get_preprocessor (chưa có, bỏ qua)",Không đâu chứa duration,[PASS] không thấy duration,,PASS
-KT05,Preprocessor trả về chưa fit và chỉ học trên train,src/preprocess.get_preprocessor,—,[SKIP] B chưa triển khai get_preprocessor (chờ merge),,SKIP
+KT04,duration không nằm trong đặc trưng của model/luật/preprocessor,"Kiểm tra: config.DROP_FOR_MODEL, rules.RULE_FEATURES, get_preprocessor().transformers",Không đâu chứa duration,[PASS] không thấy duration,,PASS
+KT05,Preprocessor trả về chưa fit và chỉ học trên train,fit trên 36168 dòng train,Chưa fit khi trả về; mọi scaler chỉ thấy đúng số dòng train,[PASS] chưa fit khi trả về; n_samples_seen_=[36168],,PASS
 KT06,"File dự đoán đúng hợp đồng (cột, 0/1, [0,1], không NaN)",pred_final.csv,Không có lỗi hợp đồng,[PASS] không lỗi,,PASS
 KT07,pred_final chỉ gồm đúng các dòng thuộc tập test,pred_final.row_id so với bank_clean split=test,Hai tập row_id bằng nhau,"[PASS] pred=9043 dòng, test=9043 dòng, trùng khớp=True",,PASS
 KT08,y_pred nhất quán với một ngưỡng duy nhất trên y_proba,"pred_final: y_pred, y_proba",min(y_proba | y_pred=1) >= max(y_proba | y_pred=0),"[PASS] min1=0.2001, max0=0.2000",,PASS
